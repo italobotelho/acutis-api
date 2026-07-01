@@ -1,4 +1,6 @@
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 import json
 import os
@@ -15,10 +17,15 @@ class GCatholicDeepSpider:
             'Referer': 'http://www.gcatholic.org/'
         }
         self.start_url = "http://www.gcatholic.org/hierarchy/pope/"
+        
+        self.session = requests.Session()
+        retries = Retry(total=5, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504])
+        self.session.mount('http://', HTTPAdapter(max_retries=retries))
+        self.session.mount('https://', HTTPAdapter(max_retries=retries))
 
     def fetch_and_save(self):
         print(f"[*] Accessing main lineage page: {self.start_url}...")
-        response = requests.get(self.start_url, headers=self.headers, timeout=15)
+        response = self.session.get(self.start_url, headers=self.headers, timeout=15)
         
         print(f"[*] Server Response Code: {response.status_code}")
         
@@ -81,33 +88,41 @@ class GCatholicDeepSpider:
         }
         
         try:
-            resp = requests.get(url, headers=self.headers, timeout=10)
+            resp = self.session.get(url, headers=self.headers, timeout=15)
             soup = BeautifulSoup(resp.text, 'html.parser')
             
-            lines = [line.strip() for line in soup.get_text(separator='\n').splitlines() if line.strip()]
+            text = re.sub(r'\s+', ' ', soup.get_text(separator=' ')).strip()
             
             # 1. Parse Header (Name and basic dates)
-            for i in range(min(10, len(lines))):
-                line = lines[i]
-                
-                if line.startswith('(') and line.endswith(')') and re.match(r'^\([A-Za-z\s\.\,\-]+\)$', line):
-                    data["baptism_name"] = line.strip('()').strip()
+            header_text = text.split("Bishop of")[0].split("Born:")[0].split("Episcopal")[0]
+            parentheses = re.findall(r'\((.*?)\)', header_text)
+            for p in parentheses:
+                b_name = p.strip()
+                if not any(c.isdigit() for c in b_name) and len(b_name) > 3:
+                    if re.fullmatch(r'[IVXLCDM]+', b_name):
+                        continue
+                    if "," in b_name:
+                        parts = b_name.split(",", 1)
+                        data["baptism_name"] = parts[0].strip()
+                        if not data.get("religious_order"):
+                            data["religious_order"] = parts[1].strip()
+                    else:
+                        data["baptism_name"] = b_name
+                    break
                     
-                if re.match(r'^\d{1,4}[\d\.\?]*\s*[-–]', line):
-                    parts = re.split(r'[-–]', line)
-                    if len(parts) >= 2:
-                        data["profile_pontificate_start"] = parts[0].strip()
-                        data["profile_pontificate_end"] = parts[1].strip()
+            date_matches = re.findall(r'((?:c\.\s*)?[\d]{1,4}(?:\.[\d]{1,2}){0,2}\??)\s*[-–\uFFFD]\s*((?:c\.\s*)?[\d]{1,4}(?:\.[\d]{1,2}){0,2}\??|…|\.\.\.)', header_text)
+            if date_matches:
+                date_range_match = date_matches[-1]
+                data["profile_pontificate_start"] = date_range_match[0].strip()
+                end_str = date_range_match[1].strip()
+                data["profile_pontificate_end"] = end_str if not all(c in '.…' for c in end_str) else None
 
             # 2. Extract Religious Order
-            for line in lines:
-                if line.startswith("Priest of ") and any(x in line for x in ["Order", "Society", "Congregation", "Friars", "Monks"]):
-                    m = re.search(r'Priest of (.*?)\s*\(\d{4}', line)
-                    if m:
-                        data["religious_order"] = m.group(1).strip()
-                        break
-                        
-            text = ' '.join(lines)
+            order_match = re.search(r'Priest\s+of\s+(.*?)\s*\(', text, re.IGNORECASE)
+            if order_match:
+                order_text = order_match.group(1).strip()
+                if any(x in order_text for x in ["Order", "Society", "Congregation", "Friars", "Monks"]):
+                    data["religious_order"] = order_text
             
             def extract(pattern):
                 match = re.search(pattern, text, re.IGNORECASE)

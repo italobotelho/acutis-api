@@ -10,12 +10,17 @@ def safe_date_parse(date_str):
     if not date_str:
         return None
         
-    clean_str = str(date_str).replace('?', '').replace('.', '-').strip()
+    clean_str = str(date_str).lower().replace('?', '').replace('c.', '').replace('circa', '').strip()
+    clean_str = clean_str.replace('.', '-').strip()
     
     try:
         from datetime import datetime, date
-        if '-' in clean_str and len(clean_str.split('-')) == 3:
-            return datetime.strptime(clean_str, "%Y-%m-%d").date()
+        if '-' in clean_str:
+            parts = clean_str.split('-')
+            if len(parts) == 3:
+                return date(int(parts[0]), int(parts[1]), int(parts[2]))
+            elif len(parts) == 2:
+                return date(int(parts[0]), int(parts[1]), 1)
             
         if clean_str.isdigit():
             return date(int(clean_str), 1, 1)
@@ -123,8 +128,6 @@ def seed_popes_from_json():
             mod_start = "circa" if len(str_start.strip()) <= 4 else "exact"
             mod_end = "circa" if len(str_end.strip()) <= 4 else "exact"
 
-            parsed_elected = safe_date_parse(p_data.get("elected_pontiff_date")) or exact_start
-
             new_pope = Pope(
                 succession_number=int(p_data["succession_number"]),
                 papal_name=p_data["papal_name"],
@@ -148,15 +151,9 @@ def seed_popes_from_json():
                 consecrated_bishop_date=safe_date_parse(p_data.get("consecrated_bishop_date")),
                 created_cardinal_date=safe_date_parse(p_data.get("created_cardinal_date")),
                 
-                elected_pontiff_date=parsed_elected, 
-                installed_pontiff_date=safe_date_parse(p_data.get("installed_pontiff_date")),
-                
                 death_date=safe_date_parse(p_data.get("death_date")), 
                 death_place=p_data.get("death_place"),
                 
-                beatified_date=safe_date_parse(p_data.get("beatified_date")),
-                canonised_date=safe_date_parse(p_data.get("canonised_date")),
-                feast_day=p_data.get("feast_day"),
                 buried_at=p_data.get("buried_at")
             )
             
