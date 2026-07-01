@@ -7,3 +7,7 @@ env/
 .env
 
 .vscode/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store

@@ -46,13 +46,9 @@ class PopeResponse(BaseModel):
     ordained_priest_date: Optional[date] = None
     consecrated_bishop_date: Optional[date] = None
     created_cardinal_date: Optional[date] = None
-    elected_pontiff_date: Optional[date] = None
     death_date: Optional[date] = None
     death_place: Optional[str] = None
-    beatified_date: Optional[date] = None
-    canonised_date: Optional[date] = None
     
-    feast_day: Optional[str] = None
     buried_at: Optional[str] = None
 
     class Config:
