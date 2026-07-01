@@ -73,11 +73,17 @@ def seed_saints():
         # Parse Death Date
         d_date = safe_date_parse(data.get('death_date_raw'))
         
+        # Clean Death Place (e.g. remove "† 73" or "Age 80")
+        d_place = data.get('death_place')
+        if d_place:
+            d_place = re.sub(r'†\s*\d*', '', d_place).strip()
+            d_place = re.sub(r'(?i)(?:-|,|;)?\s*Age\s*\d+', '', d_place).strip()
+        
         saint = models.Saint(
             official_name=data['official_name'],
             current_status=current_status,
             vocation=data.get('religious_order'), # Save order in vocation since models.py doesn't have religious_order for Saints
-            death_place=data.get('death_place'),
+            death_place=d_place,
             death_date=d_date,
             feast_month=f_month,
             feast_day=f_day,

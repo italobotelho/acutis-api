@@ -40,7 +40,7 @@ def extract_saints_from_page(soup):
                     zorder.extract() # Remove from DOM
                 
                 # Official Name
-                raw_name = zname.get_text(strip=True)
+                raw_name = zname.get_text(separator=' ', strip=True)
                 # Clean up trailing commas or spaces
                 data['official_name'] = raw_name.strip(', ')
                 
@@ -58,11 +58,15 @@ def extract_saints_from_page(soup):
                         znote = val_td.find('span', class_='znote')
                         if znote:
                             place = znote.get_text(strip=True).strip('() ')
+                            place = re.sub(r'[✝🩸]', '', place)
+                            place = re.sub(r'(?i)(?:-|,|;)?\s*Age\s*\d+', '', place).strip('() ')
                             data['death_place'] = place
                             znote.extract()
                             
                         # Extract death date
-                        date_text = val_td.get_text(strip=True).replace('🩸', '').strip()
+                        date_text = val_td.get_text(strip=True)
+                        date_text = re.sub(r'[✝🩸]', '', date_text)
+                        date_text = re.sub(r'\(Age \d+\)', '', date_text).strip()
                         if date_text:
                             data['death_date_raw'] = date_text
                             
