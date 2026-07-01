@@ -1,0 +1,2679 @@
+[
+    {
+        "gcatholic_id": "68878",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "Aaron",
+        "death_place": "Sandomierz,Poland",
+        "death_date_raw": "1260.06.02",
+        "feast_date_raw": "06.02",
+        "short_bio": "Cleric of Order of Preachers (Dominicans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69687",
+        "current_status": "Saint",
+        "official_name": "Aaron",
+        "death_place": "Caerleon,England",
+        "death_date_raw": "304?",
+        "feast_date_raw": "06.22",
+        "short_bio": "Layperson. Companion of Saint Julius . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70061",
+        "current_status": "Saint",
+        "official_name": "Aaron",
+        "death_date_raw": "B.C.",
+        "feast_date_raw": "07.01",
+        "short_bio": "Prophet. High priest. Father of Saint Eleazar .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71359",
+        "current_status": "Saint",
+        "official_name": "Abaco",
+        "death_place": "Nymphae Catabassi,Italy",
+        "death_date_raw": "270",
+        "feast_date_raw": "01.19",
+        "short_bio": "Layperson. Son of Saint Mario and Saint Marta . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71734",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Abbonde Fleury",
+        "death_place": "La Réole,France† 58",
+        "death_date_raw": "1004.11.13",
+        "feast_date_raw": "11.13",
+        "short_bio": "Abbot and religious of Benedictine Confederation of the Order of Saint Benedict (Benedictines) . Abbot of Fleury. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71974",
+        "current_status": "Saint",
+        "official_name": "Abbondio",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "304",
+        "feast_date_raw": "09.16",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71975",
+        "current_status": "Saint",
+        "official_name": "Abbondio",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "258",
+        "feast_date_raw": "08.23",
+        "short_bio": "Layperson. Companion of Saint Ireneo . Buried in Cemetery of San Lorenzo on Via Tiburtina. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68165",
+        "current_status": "Saint",
+        "official_name": "’Abd-al-Mu’tīMasābkī",
+        "death_place": "Damascus,Syria",
+        "death_date_raw": "1860.07.10",
+        "feast_date_raw": "07.10",
+        "short_bio": "Layperson of Damascus ( Maronite Rite ) . Brother of (none) Fransīs Masābkī and (none) Rūfayīl Masābkī . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71418",
+        "current_status": "Saint",
+        "official_name": "Abdasof Kaskar",
+        "death_place": "Kashkar,Iraq",
+        "death_date_raw": "377",
+        "feast_date_raw": "05.16",
+        "short_bio": "Archbishop. Companion of Saint Abdjesus of Kaskar . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73609",
+        "current_status": "Saint",
+        "official_name": "Abdjesusof Kaskar",
+        "death_place": "Kashkar,Iraq",
+        "death_date_raw": "377",
+        "feast_date_raw": "05.16",
+        "short_bio": "Deacon. Companion of Saint Abdas of Kaskar . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69879",
+        "current_status": "Saint",
+        "official_name": "Abdon",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "251?",
+        "feast_date_raw": "07.30",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64881",
+        "current_status": "Blessed",
+        "religious_order": "F.M.S.",
+        "official_name": "Abdón",
+        "death_place": "Toledo,Spain† 41",
+        "death_date_raw": "1936.08.23",
+        "short_bio": "Religious of Marist Brothers . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80921",
+        "official_name": "AbdónMuñoz López",
+        "death_place": "Santander, Cantabria,Spain",
+        "death_date_raw": "1937.05.15",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68844",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "Abel",
+        "death_place": "Sandomierz,Poland",
+        "death_date_raw": "1260.06.02",
+        "feast_date_raw": "06.02",
+        "short_bio": "Priest of Order of Preachers (Dominicans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64945",
+        "current_status": "Blessed",
+        "religious_order": "C.M.F.",
+        "official_name": "AbelardoGarcía Palacios",
+        "death_place": "Fernán Caballero, Ciudad Real,Spain† 22",
+        "death_date_raw": "1936.07.28",
+        "short_bio": "Religious of Missionary Sons of the Immaculate Heart of Mary (Claretians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72051",
+        "current_status": "Saint",
+        "official_name": "Abibusof Edessa",
+        "death_place": "Edessa,Turkiye† 15",
+        "death_date_raw": "322",
+        "feast_date_raw": "09.02",
+        "short_bio": "Deacon. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "63643",
+        "current_status": "Blessed",
+        "religious_order": "C.P.",
+        "official_name": "Abilio de la Cruz",
+        "death_place": "Manzanares, Ciudad Real,Spain† 19",
+        "death_date_raw": "1936.07.23",
+        "feast_date_raw": "07.23",
+        "short_bio": "Religious of Congregation of the Passion (Passionists) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64279",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "AbilioSáiz López",
+        "death_place": "La Tejera, Tineo, Asturias,Spain† 42",
+        "death_date_raw": "1936.08.18",
+        "short_bio": "Religious of Order of Preachers (Dominicans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69885",
+        "current_status": "Saint",
+        "official_name": "Aboof Tblisi",
+        "death_place": "Tblisi,Georgia",
+        "death_date_raw": "786.01.06",
+        "short_bio": "Layperson. Muslim convert. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68875",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "Abraham",
+        "death_place": "Sandomierz,Poland",
+        "death_date_raw": "1260.06.02",
+        "feast_date_raw": "06.02",
+        "short_bio": "Subdeacon of Order of Preachers (Dominicans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70069",
+        "current_status": "Saint",
+        "official_name": "Abraham",
+        "death_date_raw": "B.C.",
+        "feast_date_raw": "10.09",
+        "short_bio": "Patriarch.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70007",
+        "current_status": "Saint",
+        "official_name": "Abrahamd’Auvergne",
+        "death_place": "Clermont,France",
+        "death_date_raw": "479",
+        "feast_date_raw": "06.15",
+        "short_bio": "Abbot.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71309",
+        "current_status": "Saint",
+        "official_name": "Abrahamof Arbil",
+        "death_place": "Iraq",
+        "death_date_raw": "344.11.01",
+        "feast_date_raw": "01.31",
+        "short_bio": "Bishop of Arbil . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73908",
+        "current_status": "Saint",
+        "official_name": "Abrahamof Kidunja",
+        "death_place": "Edessa,Syria",
+        "death_date_raw": "366",
+        "feast_date_raw": "10.29",
+        "short_bio": "Anchorite.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69889",
+        "current_status": "Saint",
+        "official_name": "Abrahamof Persia",
+        "death_place": "Persia,Iran",
+        "death_date_raw": "339",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72315",
+        "current_status": "Saint",
+        "official_name": "Absalonof Caesarea",
+        "death_place": "Turkiye",
+        "death_date_raw": "I century",
+        "short_bio": "Layperson. Companion of Saint Lucius of Caesarea and Saint Lorgius of Caesarea . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73665",
+        "current_status": "Saint",
+        "official_name": "Abudimusof Bozcaada",
+        "death_place": "Tenedos,Turkiye",
+        "death_date_raw": "305",
+        "feast_date_raw": "07.15",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69740",
+        "current_status": "Saint",
+        "official_name": "Abundiode Córdoba",
+        "death_place": "Córdoba,Spain",
+        "death_date_raw": "854.07.11",
+        "feast_date_raw": "07.11",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73385",
+        "current_status": "Saint",
+        "official_name": "Abundius",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "564?",
+        "feast_date_raw": "04.15",
+        "short_bio": "Layperson. Sacristan of the church of Saint Peter.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65316",
+        "current_status": "Blessed",
+        "religious_order": "M.S.C.",
+        "official_name": "AbundoMartín Rodríguez",
+        "death_place": "Pont de Ser, Serinyá, Girona,Spain† 28",
+        "death_date_raw": "1936.09.29",
+        "short_bio": "Priest of Missionaries of the Sacred Heart of Jesus (Sacred Heart Missionaries) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65503",
+        "current_status": "Blessed",
+        "religious_order": "S.P. ad V.",
+        "official_name": "Acacio María",
+        "death_place": "Barcelona,Spain† 21",
+        "death_date_raw": "1937.02.15",
+        "short_bio": "Religious of Congregation of Saint Peter in Chains . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73703",
+        "current_status": "Saint",
+        "official_name": "Acatiusof Miletus",
+        "death_place": "Miletus,Turkiye",
+        "death_date_raw": "310?",
+        "feast_date_raw": "07.28",
+        "short_bio": "Layperson. Bishop?. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72416",
+        "current_status": "Saint",
+        "official_name": "Acatiusof Prusa",
+        "death_place": "Prusa,Turkiye",
+        "death_date_raw": "300?",
+        "short_bio": "Priest. Companion of Saint Patrick of Prusa , Saint Menander of Prusa and Saint Polyænus of Prusa . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69026",
+        "current_status": "Saint",
+        "religious_order": "O.F.M.",
+        "official_name": "Accursio",
+        "death_place": "Marrakesh,Morocco",
+        "death_date_raw": "1220.01.16",
+        "feast_date_raw": "01.16",
+        "short_bio": "Religious of Order of Friars Minor (Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66479",
+        "current_status": "Saint",
+        "official_name": "AchillesKiwanuka",
+        "death_place": "Namugongo, Mpigi,Uganda† 16",
+        "death_date_raw": "1886.06.03",
+        "feast_date_raw": "06.03",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67812",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Conv.",
+        "official_name": "Achilles",
+        "death_place": "Borovikovshchina,Belarus† 32",
+        "death_date_raw": "1943.07.19",
+        "feast_date_raw": "07.19",
+        "short_bio": "Priest of Order of Friars Minor Conventual (Conventual Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69144",
+        "current_status": "Saint",
+        "official_name": "Achilleus",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "III century?",
+        "feast_date_raw": "05.12",
+        "short_bio": "Layperson. Companion of Saint Nereus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73924",
+        "current_status": "Saint",
+        "official_name": "Acindynus",
+        "death_place": "Persia,Iraq",
+        "death_date_raw": "330",
+        "feast_date_raw": "11.02",
+        "short_bio": "Layperson. Companion of Saint Pegasius , Saint Aphthonius , Saint Elpidephorus and Saint Anempodistus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69744",
+        "current_status": "Saint",
+        "official_name": "Acisclo",
+        "death_place": "Córdoba,Spain",
+        "death_date_raw": "313.11.17",
+        "feast_date_raw": "11.17",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70441",
+        "current_status": "Blessed",
+        "official_name": "Acisclo JuanCarmona López",
+        "death_place": "Belmez, Córdoba,Spain† 64",
+        "death_date_raw": "1936.10.02",
+        "short_bio": "Priest of Córdoba . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73784",
+        "current_status": "Saint",
+        "official_name": "Aconzio",
+        "death_place": "Porto,Italy",
+        "death_date_raw": "172",
+        "feast_date_raw": "09.05",
+        "short_bio": "Layperson. Companion of Saint Nonno , Saint Ercolano and Saint Taurino . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71336",
+        "current_status": "Saint",
+        "official_name": "Acuzio",
+        "death_place": "Pozzuoli,Italy",
+        "death_date_raw": "305.09.19",
+        "feast_date_raw": "10.18",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73675",
+        "current_status": "Saint",
+        "official_name": "Acyllinus",
+        "death_place": "Scillium,Tunisia",
+        "death_date_raw": "180.07.17",
+        "feast_date_raw": "07.17",
+        "short_bio": "Layperson. Companion of Saint Speratus , Saint Narzal , Saint Cythinus , Saint Veturius , Saint Felix , Saint Lætantius , Saint Januaria , Saint Generosa , Saint Vestina , Saint Donata and Saint Secunda . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70607",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Adadu Mans",
+        "death_place": "Le Mans,France",
+        "death_date_raw": "692",
+        "feast_date_raw": "12.04",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Saint-Marie of Le Mans.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71040",
+        "current_status": "Saint",
+        "official_name": "Adalarvon Erfurt",
+        "death_place": "Dokkum,Netherlands",
+        "death_date_raw": "754.06.05",
+        "feast_date_raw": "06.05",
+        "short_bio": "Bishop. Killed with Saint Boniface . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71375",
+        "current_status": "Saint",
+        "official_name": "Adalardde Corbie",
+        "death_place": "Corbie,France† 74",
+        "death_date_raw": "827.01.02",
+        "feast_date_raw": "01.02",
+        "short_bio": "Abbot. Abbot of Corvey.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "29211",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Adalbert",
+        "death_place": "Święty Gaj,Poland† 39",
+        "death_date_raw": "997.04.23",
+        "feast_date_raw": "04.23",
+        "short_bio": "Bishop and religious of Benedictine Confederation of the Order of Saint Benedict (Benedictines) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65000",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Adalberto Juan",
+        "death_place": "Paracuellos de Jarama, Madrid,Spain† 32",
+        "death_date_raw": "1936.11.30",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64633",
+        "current_status": "Blessed",
+        "religious_order": "O. Carm.",
+        "official_name": "Adalberto María",
+        "death_place": "Carabanchel Bajo, Madrid,Spain† 20",
+        "death_date_raw": "1936.08.18",
+        "short_bio": "Religious of Order of the Brothers of Our Lady of Mount Carmel (Carmelites) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80920",
+        "official_name": "AdalbertoSusilla Bustamante",
+        "death_place": "Santander, Cantabria,Spain† 20",
+        "death_date_raw": "1937.03.02",
+        "short_bio": "Layperson of Santander . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71761",
+        "current_status": "Saint",
+        "official_name": "Adalrichvon Schwaben",
+        "death_place": "Ufenau,Switzerland",
+        "death_date_raw": "973.09.29",
+        "feast_date_raw": "09.29",
+        "short_bio": "Priest. Monk of Monastery of Einsiedeln.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65850",
+        "current_status": "Blessed",
+        "official_name": "AdamArakawa",
+        "death_place": "Shiki, Amakusa, 長崎県,Japan† 62",
+        "death_date_raw": "1614.06.05",
+        "short_bio": "Layperson of Fukuoka . Married. Catechist. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67789",
+        "current_status": "Blessed",
+        "official_name": "AdamBargielski",
+        "death_place": "KZ Dachau, Bayern,Germany† 39",
+        "death_date_raw": "1942.09.08",
+        "feast_date_raw": "09.08",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71387",
+        "current_status": "Saint",
+        "official_name": "Adamodi Fermo",
+        "death_date_raw": "1209?",
+        "feast_date_raw": "05.16",
+        "short_bio": "Abbot. Abbot of San Savino Monastery in Marche.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72531",
+        "current_status": "Saint",
+        "official_name": "Adautto",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "303?",
+        "feast_date_raw": "08.30",
+        "short_bio": "Layperson. Companion of Saint Felice . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71765",
+        "current_status": "Saint",
+        "official_name": "Adélaïdede Bourgogne",
+        "death_place": "Seltz,France† 67",
+        "death_date_raw": "999.12.16",
+        "feast_date_raw": "12.16",
+        "short_bio": "Empress of Holy Roman Empire .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68114",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Adelaide of Vilich",
+        "death_place": "Köln,Germany† 44",
+        "death_date_raw": "1015.02.05",
+        "feast_date_raw": "02.05",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72293",
+        "current_status": "Saint",
+        "official_name": "Adelbertvan Egmond",
+        "death_place": "Egmond,Netherlands",
+        "death_date_raw": "740?",
+        "feast_date_raw": "06.25",
+        "short_bio": "Deacon. Abbot. Missionary with Saint Willibrord .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64124",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "AdelfaSoro Bo",
+        "death_place": "Barcelona,Spain† 49",
+        "death_date_raw": "1936.07.27",
+        "short_bio": "Religious of Order of Preachers (Dominican Nuns) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71598",
+        "current_status": "Saint",
+        "official_name": "Adelinede Mortain",
+        "death_place": "Savigny,France",
+        "death_date_raw": "1125",
+        "feast_date_raw": "10.20",
+        "short_bio": "Abbess of Abbey of Dames Blanches in Mortain . Brother of Saint Vital de Savigny .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73812",
+        "current_status": "Saint",
+        "official_name": "Adelphede Remiremont",
+        "death_place": "Remiremont,France",
+        "death_date_raw": "670",
+        "feast_date_raw": "09.11",
+        "short_bio": "Abbot. Third abbot of Remiremont. Nephew of Saint Romaric de Remiremont .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69847",
+        "current_status": "Saint",
+        "official_name": "Adeltruded’Aurillac",
+        "death_place": "† 49",
+        "death_date_raw": "879?",
+        "short_bio": "Layperson. Mother of Saint Géraud d’Aurillac .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71736",
+        "current_status": "Saint",
+        "official_name": "Adéraldde Troyes",
+        "death_place": "Troyes,France",
+        "death_date_raw": "1004",
+        "feast_date_raw": "10.20",
+        "short_bio": "Archdeacon.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67123",
+        "current_status": "Blessed",
+        "official_name": "AdilioDaronch",
+        "death_place": "Feijão Miúdo, Três Passos, RS,Brazil† 15",
+        "death_date_raw": "1924.05.21",
+        "short_bio": "Layperson of Frederico Westphalen . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69025",
+        "current_status": "Saint",
+        "religious_order": "O.F.M.",
+        "official_name": "Adiuto",
+        "death_place": "Marrakesh,Morocco",
+        "death_date_raw": "1220.01.16",
+        "feast_date_raw": "01.16",
+        "short_bio": "Religious of Order of Friars Minor (Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71596",
+        "current_status": "Saint",
+        "official_name": "Adjutorde Vernon",
+        "death_place": "Thiron-Gardais,France† 60",
+        "death_date_raw": "1131.04.30",
+        "feast_date_raw": "04.30",
+        "short_bio": "Religious. Norman knight and crusader. Monk of Tiron.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70346",
+        "current_status": "Blessed",
+        "official_name": "Adolfo BonifacioCamacho Caballero",
+        "death_place": "Castuera, Badajoz,Spain† 54",
+        "death_date_raw": "1936.07.25",
+        "short_bio": "Priest of Córdoba . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69827",
+        "current_status": "Saint",
+        "official_name": "Adolfode Córdoba",
+        "death_place": "Córdoba,Spain",
+        "death_date_raw": "822.09.27",
+        "feast_date_raw": "09.27",
+        "short_bio": "Layperson. Brother of Saint Juan de Córdoba and Saint Áurea de Córdoba . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65350",
+        "current_status": "Blessed",
+        "religious_order": "C.M.F.",
+        "official_name": "Adolfode Esteban Rada",
+        "death_place": "Barcelona,Spain† 23",
+        "death_date_raw": "1936.07.31",
+        "short_bio": "Religious of Missionary Sons of the Immaculate Heart of Mary (Claretians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64481",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Adolfo Jaime",
+        "death_place": "Santa Maria de Corco, Barcelona,Spain† 55",
+        "death_date_raw": "1936.08.06",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64506",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Adolfo Mariano",
+        "death_place": "Barcelona,Spain† 26",
+        "death_date_raw": "1936.10",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65285",
+        "current_status": "Blessed",
+        "official_name": "AdolfoMartínez Sáez",
+        "death_place": "Pozo de Cantavieja, Tahal, Almería,Spain† 30",
+        "death_date_raw": "1936.09.26",
+        "short_bio": "Layperson of Almería . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80784",
+        "religious_order": "S.G.",
+        "official_name": "AdolfoRevilla Temiño",
+        "death_place": "Sitges, Barcelona,Spain† 22",
+        "death_date_raw": "1936.09.24",
+        "short_bio": "Religious of Brothers of Christian Instruction of Saint Gabriel (Gabrielite Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "46774",
+        "current_status": "Blessed",
+        "official_name": "AdolphKolping",
+        "death_place": "Köln,Germany† 51",
+        "death_date_raw": "1865.12.04",
+        "feast_date_raw": "12.04",
+        "short_bio": "Priest. Founder of the Kolping Association.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66482",
+        "current_status": "Saint",
+        "official_name": "AdolphusMukasa Ludigo",
+        "death_place": "Namugongo, Mpigi,Uganda† 24",
+        "death_date_raw": "1886.06.03",
+        "feast_date_raw": "06.03",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66744",
+        "current_status": "Blessed",
+        "official_name": "AdrianFortescue",
+        "death_place": "London,England† 58",
+        "death_date_raw": "1539.07.09",
+        "feast_date_raw": "07.09",
+        "short_bio": "Layperson of London . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "17241",
+        "current_status": "Saint",
+        "official_name": "Adrian III",
+        "death_place": "Modena,Italy† 54",
+        "death_date_raw": "885.08",
+        "feast_date_raw": "07.08",
+        "short_bio": "Pope.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80773",
+        "religious_order": "S.G.",
+        "official_name": "Adrián JoséLaporte",
+        "death_place": "Gavà, Barcelona,Spain† 50",
+        "death_date_raw": "1936.07.25",
+        "short_bio": "Religious of Brothers of Christian Instruction of Saint Gabriel (Gabrielite Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64870",
+        "current_status": "Blessed",
+        "religious_order": "F.M.S.",
+        "official_name": "Adrián",
+        "death_place": "Paracuellos de Jarama, Madrid,Spain† 40",
+        "death_date_raw": "1936.08.11",
+        "short_bio": "Religious of Marist Brothers . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72585",
+        "current_status": "Saint",
+        "official_name": "Adrianof Batanea",
+        "death_place": "Caesarea Maritima,Israel",
+        "death_date_raw": "308.03.05",
+        "feast_date_raw": "03.05",
+        "short_bio": "Layperson. Companion of Saint Eubulus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69696",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Adrianof Canterbury",
+        "death_date_raw": "710.01.09",
+        "feast_date_raw": "01.09",
+        "short_bio": "Abbot and religious of Benedictine Confederation of the Order of Saint Benedict (Benedictines) . Abbot of Sts. Peter and Paul Abbey in Canterbury.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72290",
+        "current_status": "Saint",
+        "official_name": "Adrianof Nicomedia",
+        "death_place": "Nicomedia,Turkiye",
+        "death_date_raw": "306.03.04",
+        "feast_date_raw": "09.08",
+        "short_bio": "Layperson. Husband of Natalia. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70356",
+        "current_status": "Blessed",
+        "official_name": "AdrianaMorales Solís",
+        "death_place": "Puente Genil, Córdoba,Spain† 55",
+        "death_date_raw": "1936.07.27",
+        "short_bio": "Layperson of Córdoba . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66977",
+        "current_status": "Saint",
+        "religious_order": "O. Praem.",
+        "official_name": "Adrianusvan Hilvarenbeek",
+        "death_place": "Brielle, Zuid-Holland,Netherlands† 43",
+        "death_date_raw": "1572.07.09",
+        "feast_date_raw": "07.09",
+        "short_bio": "Priest of Order of the Canons Regular of Prémontré (Norbertines, Premonstratensians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73480",
+        "current_status": "Saint",
+        "official_name": "Adrionof Alexandria",
+        "death_place": "Alexandria,Egypt",
+        "death_date_raw": "IV century?",
+        "feast_date_raw": "05.17",
+        "short_bio": "Layperson. Companion of Saint Victor of Alexandria and Saint Basilla of Alexandria . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73372",
+        "current_status": "Saint",
+        "official_name": "Aedesiusof Alexandria",
+        "death_place": "Alexandria,Egypt",
+        "death_date_raw": "306",
+        "feast_date_raw": "04.09",
+        "short_bio": "Layperson. Brother of Saint Aphian . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71762",
+        "current_status": "Saint",
+        "official_name": "Ælflæda",
+        "death_place": "Romsey,England",
+        "death_date_raw": "970?",
+        "feast_date_raw": "10.23",
+        "short_bio": "Abbess of Romsey Abbey .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70526",
+        "current_status": "Saint",
+        "religious_order": "O. Cist.",
+        "official_name": "Aelredof Rievaulx",
+        "death_place": "Rievaulx, Yorkshire,England† 56",
+        "death_date_raw": "1167.01.12",
+        "feast_date_raw": "01.12",
+        "short_bio": "Abbot and religious of Order of Cistercians (Cistercians) . Abbot of Rievaulx.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71250",
+        "current_status": "Saint",
+        "official_name": "Æthelberhtof Kent",
+        "death_place": "England† 65",
+        "death_date_raw": "616.02.24",
+        "feast_date_raw": "02.24",
+        "short_bio": "King of Kent .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70610",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Æthelburhde Faremoutiers",
+        "death_place": "France",
+        "death_date_raw": "664",
+        "feast_date_raw": "07.07",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Faremoutiers Abbey.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "74203",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Æthelburhof Barking",
+        "death_place": "England",
+        "death_date_raw": "686?",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Barking. Sister of Saint Erkenwald .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68675",
+        "current_status": "Blessed",
+        "religious_order": "S.J.",
+        "official_name": "AfonsoPacheco",
+        "death_place": "Cuncolim,India† 31",
+        "death_date_raw": "1583.07.15",
+        "feast_date_raw": "07.25",
+        "short_bio": "Priest of Society of Jesus (Jesuits) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69579",
+        "current_status": "Saint",
+        "official_name": "Afravon Augsburg",
+        "death_place": "Augsburg,Germany",
+        "death_date_raw": "304",
+        "feast_date_raw": "08.07",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73375",
+        "current_status": "Saint",
+        "official_name": "Africanus",
+        "death_place": "Carthage,Tunisia",
+        "death_date_raw": "250?",
+        "feast_date_raw": "04.10",
+        "short_bio": "Layperson. Companion of Saint Terence , Saint Maximus , Saint Pompeius , Saint Alexandar and Saint Theodore . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70480",
+        "current_status": "Saint",
+        "official_name": "Agabus",
+        "death_place": "Antioch,Turkiye",
+        "death_date_raw": "I century",
+        "feast_date_raw": "04.08",
+        "short_bio": "Prophet. One of the Seventy Disciples.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70638",
+        "current_status": "Saint",
+        "official_name": "Agape",
+        "death_place": "Thessaloniki,Greece",
+        "death_date_raw": "304",
+        "feast_date_raw": "04.01",
+        "short_bio": "Layperson. Sister of Saint Chionia . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64516",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Agapio",
+        "death_place": "Barcelona,Spain† 55",
+        "death_date_raw": "1936.12.02",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73204",
+        "current_status": "Saint",
+        "official_name": "Agapisof Antioch",
+        "death_place": "Antioch,Turkiye",
+        "death_date_raw": "IV century",
+        "feast_date_raw": "02.15",
+        "short_bio": "Layperson. Companion of Saint Isicus of Antioch , Saint Joseph of Antioch , Saint Romanus of Antioch , Saint Zosimus of Antioch and Saint Baralus of Antioch . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72535",
+        "current_status": "Saint",
+        "official_name": "Agapito",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "118?",
+        "short_bio": "Layperson. Son of Saint Eustace and Saint Teopista . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65431",
+        "current_status": "Blessed",
+        "religious_order": "C.M.",
+        "official_name": "AgapitoAlcalde Garrido",
+        "death_place": "Valencia,Spain† 69",
+        "death_date_raw": "1936.07.31",
+        "short_bio": "Priest of Congregation of the Mission (Vincentians, Lazarists) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71339",
+        "current_status": "Saint",
+        "official_name": "Agapitodi Palestrina",
+        "death_place": "Palestrina,Italy† 15",
+        "death_date_raw": "273",
+        "feast_date_raw": "08.18",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64807",
+        "current_status": "Blessed",
+        "official_name": "AgapitoGorgues Manresa",
+        "death_place": "Cerviá, Lleida,Spain† 23",
+        "death_date_raw": "1936.10.23",
+        "short_bio": "Priest of Tarragona . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64533",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Agapito León",
+        "death_place": "Valdepeñas, Ciudad Real,Spain† 33",
+        "death_date_raw": "1936.08.19",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64785",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Agapito Modesto",
+        "death_place": "Tarragona,Spain† 29",
+        "death_date_raw": "1936.08.28",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72512",
+        "current_status": "Saint",
+        "official_name": "Agapitus",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "258.08.06",
+        "feast_date_raw": "08.07",
+        "short_bio": "Deacon. Companion of Saint Sixtus II . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71487",
+        "current_status": "Saint",
+        "official_name": "Agapius",
+        "death_place": "Constantine in Numidia,Algeria",
+        "death_date_raw": "259",
+        "feast_date_raw": "05.04",
+        "short_bio": "Bishop. Companion of Saint Secondinus , Saint Tertulla , Saint Antonia and Saint Emilian . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73923",
+        "current_status": "Saint",
+        "official_name": "Agapius",
+        "death_place": "Sebaste,Armenia",
+        "death_date_raw": "315",
+        "feast_date_raw": "11.02",
+        "short_bio": "Layperson. Soldier. Companion of Saint Carterius , Saint Styriacus , Saint Tobias and Saint Eudoxius . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73995",
+        "current_status": "Saint",
+        "official_name": "Agapius",
+        "death_place": "Caesarea,Palestine",
+        "death_date_raw": "306",
+        "feast_date_raw": "11.21",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "75162",
+        "current_status": "Saint",
+        "official_name": "Agapius",
+        "death_place": "Caesarea in Palestina,Palestine",
+        "death_date_raw": "303",
+        "feast_date_raw": "03.24",
+        "short_bio": "Layperson. Companion of Saint Timolaus , Saint Denis , Saint Pausides , Saint Alexander , Saint Romulus , Saint Alexander and Saint Denis . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73753",
+        "current_status": "Saint",
+        "official_name": "Agapiusof Edessa",
+        "death_place": "Edessa,Turkiye",
+        "death_date_raw": "304?",
+        "feast_date_raw": "08.21",
+        "short_bio": "Layperson. Son of Saint Bassa of Edessa . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73741",
+        "current_status": "Saint",
+        "official_name": "Agapiusof Palestine",
+        "death_place": "Gaza,Palestine",
+        "death_date_raw": "304",
+        "short_bio": "Layperson. Companion of Saint Timothy of Palestine and Saint Thecla of Palestine . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71307",
+        "current_status": "Saint",
+        "official_name": "Agatangelodi Roma",
+        "death_place": "Ancira,Turkiye",
+        "death_date_raw": "312",
+        "feast_date_raw": "01.23",
+        "short_bio": "Deacon. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65886",
+        "current_status": "Blessed",
+        "official_name": "Agatha",
+        "death_place": "Kyōto, 京都府,Japan",
+        "death_date_raw": "1619.10.06",
+        "short_bio": "Layperson of Kyoto . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66278",
+        "current_status": "Saint",
+        "official_name": "AgathaChŏn Kyŏng-hyŏb",
+        "death_place": "Small West Gate, Seoul,South Korea† 48",
+        "death_date_raw": "1839.09.26",
+        "feast_date_raw": "09.26",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66382",
+        "current_status": "Blessed",
+        "official_name": "AgathaHan Sin-ae",
+        "death_place": "Small West Gate, Seoul,South Korea",
+        "death_date_raw": "1801.07.02",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66247",
+        "current_status": "Saint",
+        "official_name": "AgathaKim A-gi",
+        "death_place": "Small West Gate, Seoul,South Korea† 51",
+        "death_date_raw": "1839.05.24",
+        "feast_date_raw": "05.24",
+        "short_bio": "Layperson. Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66306",
+        "current_status": "Saint",
+        "official_name": "AgathaKwŏn Chin-i",
+        "death_place": "Dangkogae, Seoul,South Korea† 19",
+        "death_date_raw": "1840.01.31",
+        "feast_date_raw": "01.31",
+        "short_bio": "Layperson. Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66034",
+        "current_status": "Saint",
+        "official_name": "AgathaLin Zhao",
+        "death_place": "Maokou, Langdai, 貴州,China† 40",
+        "death_date_raw": "1858.01.28",
+        "feast_date_raw": "01.28",
+        "short_bio": "Layperson of Guizhou 貴州 . Catechist. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66410",
+        "current_status": "Blessed",
+        "official_name": "Agatha MagdalenaKim Yun-deok",
+        "death_place": "Daegu, Gyeongsang-do,South Korea† 49",
+        "death_date_raw": "1815.04",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69131",
+        "current_status": "Saint",
+        "official_name": "Agatha of Sicily",
+        "death_place": "Catania,Italy† 20",
+        "death_date_raw": "251?",
+        "feast_date_raw": "02.05",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66297",
+        "current_status": "Saint",
+        "official_name": "AgathaYi",
+        "death_place": "Seoul Prison,South Korea† 15",
+        "death_date_raw": "1840.01.09",
+        "feast_date_raw": "01.09",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66318",
+        "current_status": "Saint",
+        "official_name": "AgathaYi Kan-nan",
+        "death_place": "Seoul Prison,South Korea† 31",
+        "death_date_raw": "1846.09.20",
+        "feast_date_raw": "09.20",
+        "short_bio": "Layperson. Widow. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66304",
+        "current_status": "Saint",
+        "official_name": "AgathaYi Kyŏng-i",
+        "death_place": "Dangkogae, Seoul,South Korea† 25",
+        "death_date_raw": "1840.01.31",
+        "feast_date_raw": "01.31",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66246",
+        "current_status": "Saint",
+        "official_name": "AgathaYi So-sa",
+        "death_place": "Small West Gate, Seoul,South Korea† 54",
+        "death_date_raw": "1839.05.24",
+        "feast_date_raw": "05.24",
+        "short_bio": "Layperson. Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66384",
+        "current_status": "Blessed",
+        "official_name": "AgathaYun Jeom-hye",
+        "death_place": "Yanggeun, Gyeonggi-do,South Korea",
+        "death_date_raw": "1801.07.04",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68170",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Cap.",
+        "official_name": "Agathange de Vendôme",
+        "death_place": "Gondar,Ethiopia† 40",
+        "death_date_raw": "1638.08.07",
+        "feast_date_raw": "08.07",
+        "short_bio": "Priest of Order of Friars Minor Capuchin (Capuchin Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71519",
+        "current_status": "Saint",
+        "official_name": "Agathius",
+        "death_place": "Byzantium,Turkiye",
+        "death_date_raw": "303.05.08",
+        "feast_date_raw": "05.08",
+        "short_bio": "Layperson. Roman centurion. One of the Fourteen Holy Helpers. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73194",
+        "current_status": "Saint",
+        "official_name": "Agathonof Alexandria",
+        "death_place": "Alexandria,Egypt",
+        "death_date_raw": "III century?",
+        "feast_date_raw": "02.14",
+        "short_bio": "Layperson. Exorcist. Companion of Saint Bassian of Alexandria , Saint Tonionus of Alexandria , Saint Protus of Alexandria , Saint Lucius of Alexandria , Saint Kyrion of Alexandria , Saint Moses of Alexandria , Saint Dionysius of Alexandria and Saint Ammonius of Alexandria . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72267",
+        "current_status": "Saint",
+        "official_name": "Agathonica",
+        "death_place": "Pergamum,Turkiye",
+        "death_date_raw": "200?",
+        "feast_date_raw": "04.13",
+        "short_bio": "Layperson. Sister of Saint Papylus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72309",
+        "current_status": "Saint",
+        "official_name": "Agathopodes",
+        "death_place": "Turkiye",
+        "death_date_raw": "150",
+        "short_bio": "Deacon. Deacon of Saint Ignatius of Antioch .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71086",
+        "current_status": "Saint",
+        "official_name": "Agathopusof Crete",
+        "death_place": "Gortina,Greece",
+        "death_date_raw": "250",
+        "feast_date_raw": "12.23",
+        "short_bio": "Layperson. Companion of Saint Theodulus of Crete , Saint Saturninus of Crete , Saint Euporus of Crete , Saint Euporus of Crete , Saint Gelasius of Crete , Saint Zeticus of Crete , Saint Pontius of Crete , Saint Basilides of Crete and Saint Evaristus of Crete . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73746",
+        "current_status": "Saint",
+        "official_name": "Agatonicusof Tracia",
+        "death_place": "Tracia,Turkiye",
+        "death_date_raw": "III century",
+        "feast_date_raw": "08.21",
+        "short_bio": "Layperson. Companion of Saint Zoticus of Tracia . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73346",
+        "current_status": "Saint",
+        "official_name": "Agatopodus",
+        "death_place": "Thessaloniki,Greece",
+        "death_date_raw": "IV century?",
+        "feast_date_raw": "04.04",
+        "short_bio": "Deacon. Companion of Saint Theodulus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73595",
+        "current_status": "Saint",
+        "official_name": "Agilbertde Créteil",
+        "death_place": "Créteil,France",
+        "death_date_raw": "400?",
+        "feast_date_raw": "06.24",
+        "short_bio": "Layperson. Companion of Saint Agoard de Créteil . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71148",
+        "current_status": "Saint",
+        "official_name": "Agileusof Carthage",
+        "death_place": "Carthage,Tunisia",
+        "death_date_raw": "300?",
+        "feast_date_raw": "01.25",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69760",
+        "current_status": "Saint",
+        "official_name": "Agnellodi Napoli",
+        "death_place": "Napoli,Italy† 60",
+        "death_date_raw": "596.12.14",
+        "feast_date_raw": "12.14",
+        "short_bio": "Abbot.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68689",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M.",
+        "official_name": "Agnellusof Pisa",
+        "death_place": "Oxford,England† 39",
+        "death_date_raw": "1235.03.13",
+        "feast_date_raw": "03.13",
+        "short_bio": "Religious of Order of Friars Minor (Franciscans) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66033",
+        "current_status": "Saint",
+        "official_name": "AgnesCao Guiying",
+        "death_place": "Xilin, 廣西,China† 34",
+        "death_date_raw": "1856.03.01",
+        "feast_date_raw": "03.01",
+        "short_bio": "Layperson of Guizhou 貴州 . Widow. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67325",
+        "current_status": "Blessed",
+        "religious_order": "O.S.U.",
+        "official_name": "Agnès-de-Jésus",
+        "death_place": "Orange, Vaucluse,France† 44",
+        "death_date_raw": "1794.07.10",
+        "feast_date_raw": "07.10",
+        "short_bio": "Religious of Order of Saint Ursula of the Roman Union (Ursuline Sisters) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68494",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "Agnès de Jésus",
+        "death_place": "Langeac,France† 31",
+        "death_date_raw": "1634.10.19",
+        "feast_date_raw": "10.19",
+        "short_bio": "Religious of Order of Preachers (Dominican Nuns) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70609",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Agnèsde Poitiers",
+        "death_place": "France",
+        "death_date_raw": "588.05.13",
+        "feast_date_raw": "05.13",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Holy Cross in Poitiers.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66269",
+        "current_status": "Saint",
+        "official_name": "AgnesKim Hyo-ch’U",
+        "death_place": "Small West Gate, Seoul,South Korea† 22",
+        "death_date_raw": "1839.09.03",
+        "feast_date_raw": "09.03",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67129",
+        "current_status": "Saint",
+        "religious_order": "O.S.C.",
+        "official_name": "Agnes of Bohemia",
+        "death_place": "Praha,Czechia† 70",
+        "death_date_raw": "1282.03.02",
+        "feast_date_raw": "03.02",
+        "short_bio": "Religious of Poor Clares .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69126",
+        "current_status": "Saint",
+        "official_name": "Agnes of Rome",
+        "death_place": "Roma,Italy† 13",
+        "death_date_raw": "304?",
+        "feast_date_raw": "01.21",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65828",
+        "current_status": "Blessed",
+        "official_name": "AgnesTakeda",
+        "death_place": "Yatsushiro, 熊本県,Japan† 39",
+        "death_date_raw": "1603.12.09",
+        "short_bio": "Layperson of Fukuoka . Married. Wife of Blessed Simon Takeda Gohyōe . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65702",
+        "current_status": "Blessed",
+        "official_name": "AgnesTakeya",
+        "death_place": "Nishizaka, 長崎県,Japan† 41",
+        "death_date_raw": "1622.09.10",
+        "feast_date_raw": "09.10",
+        "short_bio": "Layperson of Nagasaki . Member of Confraternity of the Rosary. Wife of Blessed Cosmas Takeya Sozaburō . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71389",
+        "current_status": "Saint",
+        "official_name": "Agnesedi Assisi",
+        "death_place": "Assisi,Italy† 55",
+        "death_date_raw": "1253.11.16",
+        "feast_date_raw": "11.16",
+        "short_bio": "Abbess of Monticelli Abbey .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68270",
+        "current_status": "Saint",
+        "religious_order": "O.P.",
+        "official_name": "Agnesedi Montepulciano",
+        "death_place": "Montepulciano,Italy† 49",
+        "death_date_raw": "1317.04.20",
+        "feast_date_raw": "04.20",
+        "short_bio": "Abbess and religious of Order of Preachers (Dominican Nuns) . Mystic. Incorrupt.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73594",
+        "current_status": "Saint",
+        "official_name": "Agoardde Créteil",
+        "death_place": "Créteil,France",
+        "death_date_raw": "400?",
+        "feast_date_raw": "06.24",
+        "short_bio": "Layperson. Companion of Saint Agilbert de Créteil . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67235",
+        "current_status": "Saint",
+        "official_name": "Agostina,S.D.C.",
+        "death_place": "Roma,Italy† 30",
+        "death_date_raw": "1894.11.13",
+        "feast_date_raw": "11.13",
+        "short_bio": "Religious of Sisters of Charity of St. Jeanne-Anthide Thouret .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68929",
+        "current_status": "Blessed",
+        "religious_order": "O.S.M.",
+        "official_name": "AgostinoCennini",
+        "death_place": "Praha,Czechia",
+        "death_date_raw": "1420",
+        "short_bio": "Priest of Order of Friar Servants of Mary (Servites) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68724",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "Agostinode Fango",
+        "death_place": "Venezia,Italy† 67",
+        "death_date_raw": "1493.07.22",
+        "feast_date_raw": "07.22",
+        "short_bio": "Priest of Order of Preachers (Dominicans) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73980",
+        "current_status": "Saint",
+        "official_name": "Agostinodi Capua",
+        "death_place": "Capua,Italy",
+        "death_date_raw": "250?",
+        "feast_date_raw": "11.16",
+        "short_bio": "Layperson. Companion of Saint Felicita di Capua . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69019",
+        "current_status": "Blessed",
+        "religious_order": "O.E.S.A.",
+        "official_name": "AgostinoNovello",
+        "death_place": "Siena,Italy† 68",
+        "death_date_raw": "1309.05.19",
+        "feast_date_raw": "05.19",
+        "short_bio": "Religious of Order of Hermits of Saint Augustine (Augustinian Hermits) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67136",
+        "current_status": "Saint",
+        "official_name": "AgostinoRoscelli",
+        "death_place": "Genova,Italy† 83",
+        "death_date_raw": "1902.05.07",
+        "feast_date_raw": "05.07",
+        "short_bio": "Priest. Founder of the Congregation of Sisters of Mary Immaculate of Genova.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69554",
+        "current_status": "Saint",
+        "official_name": "Agricold’Avignon",
+        "death_place": "Avignon,France† 72",
+        "death_date_raw": "700.09.02",
+        "feast_date_raw": "09.02",
+        "short_bio": "Bishop. Son of Saint Magne d’Avignon .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70284",
+        "current_status": "Saint",
+        "official_name": "Agricoladi Bologna",
+        "death_place": "Bologna,Italy",
+        "death_date_raw": "304?",
+        "feast_date_raw": "11.04",
+        "short_bio": "Layperson. Companion of Saint Vitale di Bologna . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72438",
+        "current_status": "Saint",
+        "official_name": "Agricolaof Pannonia",
+        "death_place": "Pannonia,Hungary",
+        "death_date_raw": "IV century?",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64582",
+        "current_status": "Blessed",
+        "official_name": "AgrícolaRodríguez G. de los Huertos",
+        "death_place": "Mora, Toledo,Spain† 40",
+        "death_date_raw": "1936.07.21",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69661",
+        "current_status": "Saint",
+        "official_name": "Agrippinadi Mineo",
+        "death_place": "Italy† 14",
+        "death_date_raw": "258.06.23",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64018",
+        "current_status": "Blessed",
+        "religious_order": "C.C.V.",
+        "official_name": "Águeda de Nuestra Señora de las Virtudes",
+        "death_place": "El Saler, Valencia,Spain† 43",
+        "death_date_raw": "1936.08.19",
+        "feast_date_raw": "08.19",
+        "short_bio": "Religious of Carmelite Sisters of Charity Vedruna . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65170",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Cap.",
+        "official_name": "Agustí de Montclar de Donzell",
+        "death_place": "Pedralbes, Barcelona,Spain† 28",
+        "death_date_raw": "1936.08.13",
+        "short_bio": "Priest of Order of Friars Minor Capuchin (Capuchin Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64743",
+        "current_status": "Blessed",
+        "official_name": "AgustíIbarra Anguela",
+        "death_place": "Barcelona,Spain† 25",
+        "death_date_raw": "1936.08.15",
+        "short_bio": "Priest of Tarragona . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65363",
+        "current_status": "Blessed",
+        "religious_order": "C.M.F.",
+        "official_name": "AgustíLloses Trullols",
+        "death_place": "Lleida,Spain† 29",
+        "death_date_raw": "1936.08.21",
+        "short_bio": "Priest of Missionary Sons of the Immaculate Heart of Mary (Claretians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "75221",
+        "current_status": "Blessed",
+        "official_name": "AgustínAlcalá Henke",
+        "death_place": "Sevilla,Spain† 44",
+        "death_date_raw": "1936.07.18",
+        "short_bio": "Layperson of Sevilla . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64951",
+        "current_status": "Blessed",
+        "official_name": "AgustínBermejo Miranda",
+        "death_place": "El Barraco, Ávila,Spain† 32",
+        "death_date_raw": "1936.08.28",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66500",
+        "current_status": "Saint",
+        "official_name": "AgustínCaloca Cortés",
+        "death_place": "Colotlán, Jalisco,Mexico† 29",
+        "death_date_raw": "1927.05.25",
+        "feast_date_raw": "05.25",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80859",
+        "official_name": "Agustín DomingoIncera Torre",
+        "death_place": "Riocorvo, Cantabria,Spain",
+        "death_date_raw": "1936.09.15",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65458",
+        "current_status": "Blessed",
+        "official_name": "AgustínFernández Vázquez",
+        "death_place": "Paracuellos de Jarama, Madrid,Spain† 41",
+        "death_date_raw": "1936.08.17",
+        "short_bio": "Layperson of Madrid y Alcalá de Henares . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64010",
+        "current_status": "Blessed",
+        "religious_order": "S.D.B.",
+        "official_name": "AgustínGarcía Calvo",
+        "death_place": "Picadero de Paterna, Valencia,Spain† 31",
+        "death_date_raw": "1936.12.09",
+        "feast_date_raw": "12.10",
+        "short_bio": "Religious of Salesians of Saint John Bosco (Salesians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "76891",
+        "current_status": "Blessed",
+        "official_name": "AgustínGonzález de Lara",
+        "death_place": "Andújar, Jaén,Spain† 65",
+        "death_date_raw": "1936.08.25",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64623",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Agustín María",
+        "death_place": "Casa de Campo, Madrid,Spain† 59",
+        "death_date_raw": "1936.07.30",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65254",
+        "current_status": "Blessed",
+        "official_name": "AgustínNavarro Iniesta",
+        "death_place": "Pozo de la Lagarta, Tabernas, Almería,Spain† 34",
+        "death_date_raw": "1936.09.01",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65472",
+        "current_status": "Blessed",
+        "religious_order": "C.M.",
+        "official_name": "AgustínNogal Tobar",
+        "death_place": "Vallecas, Madrid,Spain† 51",
+        "death_date_raw": "1936.10.23",
+        "short_bio": "Religious of Congregation of the Mission (Vincentians, Lazarists) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64218",
+        "current_status": "Blessed",
+        "religious_order": "O.E.S.A.",
+        "official_name": "AgustínRenedo Martino",
+        "death_place": "Paracuellos de Jarama, Madrid,Spain† 66",
+        "death_date_raw": "1936.11.30",
+        "short_bio": "Priest of Order of Hermits of Saint Augustine (Augustinian Hermits) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65249",
+        "current_status": "Blessed",
+        "religious_order": "H.S.O.D.",
+        "official_name": "AgustínSabater Paulo",
+        "death_place": "Pozo de la Lagarta, Tabernas, Almería,Spain† 53",
+        "death_date_raw": "1936.08.31",
+        "short_bio": "Priest of Diocesan Labour Priests of the Sacred Heart of Jesus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "63788",
+        "current_status": "Blessed",
+        "religious_order": "C.M.F.",
+        "official_name": "AgustínViela Ezcurdia",
+        "death_place": "Barbastro, Huesca,Spain† 25",
+        "death_date_raw": "1936.08.15",
+        "feast_date_raw": "08.15",
+        "short_bio": "Religious of Missionary Sons of the Immaculate Heart of Mary (Claretians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65135",
+        "current_status": "Blessed",
+        "official_name": "AgustinaPeña Rodríguez,O.S.M.",
+        "death_place": "Aravaca, Madrid,Spain† 36",
+        "death_date_raw": "1936.12.05",
+        "short_bio": "Religious of Servants of Mary, Ministers of the Sick . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72332",
+        "current_status": "Saint",
+        "official_name": "Aicadre",
+        "death_place": "France",
+        "death_date_raw": "VII century",
+        "feast_date_raw": "09.15",
+        "short_bio": "Abbot. Abbot of Jumièges Abbey.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "62975",
+        "current_status": "Saint",
+        "official_name": "Aidan",
+        "death_place": "Ferns,Ireland† 73",
+        "death_date_raw": "632.01.31",
+        "feast_date_raw": "01.31",
+        "short_bio": "Bishop.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72104",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Aigulphede Lérins",
+        "death_place": "Île de Capraia,France† 46",
+        "death_date_raw": "676",
+        "feast_date_raw": "09.03",
+        "short_bio": "Abbot and religious of Benedictine Confederation of the Order of Saint Benedict (Benedictines) . Abbot of Lérins. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73780",
+        "current_status": "Saint",
+        "official_name": "Ailede Rebais",
+        "death_place": "Rebais,France",
+        "death_date_raw": "650",
+        "feast_date_raw": "08.30",
+        "short_bio": "Abbot. First abbot of Rebais.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73821",
+        "current_status": "Saint",
+        "official_name": "Aimé",
+        "death_place": "Saint-Mont,France† 58",
+        "death_date_raw": "629.09.13",
+        "feast_date_raw": "09.13",
+        "short_bio": "Abbot. Abbot of Saint-Mont.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67340",
+        "current_status": "Blessed",
+        "religious_order": "O.S.S.",
+        "official_name": "Aimée-de-Jésus",
+        "death_place": "Orange, Vaucluse,France† 60",
+        "death_date_raw": "1794.07.16",
+        "feast_date_raw": "07.16",
+        "short_bio": "Religious of Sacramentine Nuns . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68765",
+        "current_status": "Blessed",
+        "religious_order": "O.P.",
+        "official_name": "AimoneTaparelli",
+        "death_place": "Savigliano,Italy† 96",
+        "death_date_raw": "1495.08.15",
+        "feast_date_raw": "08.15",
+        "short_bio": "Priest of Order of Preachers (Dominicans) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67966",
+        "current_status": "Blessed",
+        "official_name": "AkathaPhuttha",
+        "death_place": "Ban Song Khon, Mukdahan,Thailand† 57",
+        "death_date_raw": "1940.12.26",
+        "feast_date_raw": "12.26",
+        "short_bio": "Layperson of Laos . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67964",
+        "current_status": "Blessed",
+        "official_name": "Aknaet",
+        "death_place": "Ban Song Khon, Mukdahan,Thailand† 30",
+        "death_date_raw": "1940.12.26",
+        "feast_date_raw": "12.26",
+        "short_bio": "Religious of Lovers of the Holy Cross of Xieng Vang . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "31968",
+        "current_status": "Blessed",
+        "religious_order": "O.E.S.A.",
+        "official_name": "Alainde Solminihac",
+        "death_place": "Mercuès,France† 66",
+        "death_date_raw": "1659.12.31",
+        "feast_date_raw": "12.31",
+        "short_bio": "Bishop and religious of Order of Hermits of Saint Augustine (Augustinian Hermits) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67949",
+        "current_status": "Blessed",
+        "religious_order": "M. Afr.",
+        "official_name": "AlainDieulangard",
+        "death_place": "Tizi-Ouzou,Algeria† 75",
+        "death_date_raw": "1994.12.27",
+        "short_bio": "Priest of Missionaries of Africa (White Fathers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69683",
+        "current_status": "Saint",
+        "official_name": "Alban",
+        "death_place": "St Albans,England",
+        "death_date_raw": "304?",
+        "feast_date_raw": "06.22",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71922",
+        "current_status": "Saint",
+        "official_name": "Albande Mayence",
+        "death_place": "Mainz,Germany",
+        "death_date_raw": "406",
+        "short_bio": "Priest. Missionary to the Rhineland. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66694",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Alban",
+        "death_place": "Tyburn,England† 58",
+        "death_date_raw": "1642.01.21",
+        "feast_date_raw": "01.21",
+        "short_bio": "Priest of Benedictine Confederation of the Order of Saint Benedict (Benedictines) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71513",
+        "current_status": "Saint",
+        "religious_order": "O. Cist.",
+        "official_name": "Albéricde Cîteaux",
+        "death_place": "Cîteaux,France",
+        "death_date_raw": "1109.01.26",
+        "feast_date_raw": "01.26",
+        "short_bio": "Abbot and religious of Order of Cistercians (Cistercians) . Abbot of Cîteaux.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66116",
+        "current_status": "Saint",
+        "religious_order": "M.E.M.",
+        "official_name": "AlbericoCrescitelli",
+        "death_place": "Yanzibian, 陝西,China† 37",
+        "death_date_raw": "1900.07.21",
+        "feast_date_raw": "07.21",
+        "short_bio": "Priest of Institute for Foreign Missions of Milan . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67224",
+        "current_status": "Saint",
+        "official_name": "Albert,C.F.A.P.U.",
+        "death_place": "Kraków,Poland† 71",
+        "death_date_raw": "1916.12.25",
+        "feast_date_raw": "12.25",
+        "short_bio": "Religious and founder of Brothers of the Third Order of St. Francis Servants of the Poor .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "55185",
+        "current_status": "Saint",
+        "official_name": "Albertde Louvain",
+        "death_place": "Reims,France† 25",
+        "death_date_raw": "1192.11.24",
+        "feast_date_raw": "11.24",
+        "short_bio": "Cardinal. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "75454",
+        "current_status": "Blessed",
+        "official_name": "AlbertJoubert",
+        "death_place": "Fizi, Sud-Kivu,Congo-Kinshasa† 56",
+        "death_date_raw": "1964.11.28",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68225",
+        "current_status": "Saint",
+        "official_name": "Albertof Cashel",
+        "death_place": "Ireland",
+        "death_date_raw": "VIII century?",
+        "feast_date_raw": "01.08",
+        "short_bio": "Bishop.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "53583",
+        "current_status": "Saint",
+        "religious_order": "O.P.",
+        "official_name": "Albert the Great",
+        "death_place": "Köln,Germany† 73",
+        "death_date_raw": "1280.11.15",
+        "feast_date_raw": "11.15",
+        "short_bio": "Bishop and religious of Order of Preachers (Dominicans) . Doctor of the Church.",
+        "is_doctor_of_church": true
+    },
+    {
+        "gcatholic_id": "70208",
+        "current_status": "Blessed",
+        "religious_order": "O. Cist.",
+        "official_name": "Albertin-MarieMaisonade",
+        "death_place": "Casamari,Italy",
+        "death_date_raw": "1799.05.13",
+        "short_bio": "Cleric of Order of Cistercians (Cistercians) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68343",
+        "current_status": "Blessed",
+        "official_name": "AlbertinaBerkenbrock",
+        "death_place": "Imaruí, SC,Brazil† 12",
+        "death_date_raw": "1931.06.15",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69156",
+        "current_status": "Saint",
+        "official_name": "Albertinoda Montone",
+        "death_place": "Fonte Avellana,Italy† 43",
+        "death_date_raw": "1294.04.13",
+        "feast_date_raw": "04.13",
+        "short_bio": "Abbot.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "24892",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M.",
+        "official_name": "Alberto Berdinida Sarteano",
+        "death_place": "Milano,Italy† 64",
+        "death_date_raw": "1450.08.15",
+        "short_bio": "Priest of Order of Friars Minor (Franciscans) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70505",
+        "current_status": "Blessed",
+        "official_name": "Albertoda Chiatina",
+        "death_place": "Colle Val d’Elsa,Italy† 66",
+        "death_date_raw": "1202.08.17",
+        "feast_date_raw": "08.17",
+        "short_bio": "Archpriest.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71643",
+        "current_status": "Saint",
+        "official_name": "Albertoda Prezzate",
+        "death_place": "Pontida,Italy† 69",
+        "death_date_raw": "1095.09.02",
+        "feast_date_raw": "09.02",
+        "short_bio": "Abbot of Abbey of San Giacomo in Pontida . Successor of Saint Guido di Pontida .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68793",
+        "current_status": "Blessed",
+        "religious_order": "E.C.M.C.",
+        "official_name": "Albertoda Sassoferrato",
+        "death_place": "Sassoferrato,Italy",
+        "death_date_raw": "1350.08.07",
+        "feast_date_raw": "08.07",
+        "short_bio": "Religious of Camaldolese Hermits of Mount Corona .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69027",
+        "current_status": "Saint",
+        "religious_order": "O. Carm.",
+        "official_name": "Albertodegli Abati",
+        "death_place": "Messina,Italy† 66",
+        "death_date_raw": "1307.08.07",
+        "feast_date_raw": "08.07",
+        "short_bio": "Priest of Order of the Brothers of Our Lady of Mount Carmel (Carmelites) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71656",
+        "current_status": "Saint",
+        "official_name": "Albertodi Butrio",
+        "death_place": "Ponte Nizza,Italy",
+        "death_date_raw": "1073",
+        "feast_date_raw": "09.05",
+        "short_bio": "Abbot. Founder and first abbot of Abbadia Sant'Alberto in Ponte Nizza.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68961",
+        "current_status": "Blessed",
+        "official_name": "Albertodi Villa d’Ogna",
+        "death_place": "Cremona,Italy† 64",
+        "death_date_raw": "1279.05.07",
+        "feast_date_raw": "05.07",
+        "short_bio": "Layperson.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67257",
+        "current_status": "Saint",
+        "religious_order": "S.J.",
+        "official_name": "AlbertoHurtado",
+        "death_place": "Santiago,Chile† 51",
+        "death_date_raw": "1952.08.18",
+        "feast_date_raw": "08.18",
+        "short_bio": "Priest of Society of Jesus (Jesuits) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64831",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Alberto Joaquín",
+        "death_place": "Castillonroy, Huesca,Spain† 23",
+        "death_date_raw": "1937.02.19",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64642",
+        "current_status": "Blessed",
+        "religious_order": "O. Carm.",
+        "official_name": "Alberto María",
+        "death_place": "Paracuellos de Jarama, Madrid,Spain† 42",
+        "death_date_raw": "1936.11.18",
+        "short_bio": "Priest of Order of the Brothers of Our Lady of Mount Carmel (Carmelites) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68032",
+        "current_status": "Blessed",
+        "official_name": "AlbertoMarvelli",
+        "death_place": "Rimini,Italy† 28",
+        "death_date_raw": "1946.10.05",
+        "short_bio": "Layperson. Member of Catholic Action.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "76858",
+        "current_status": "Blessed",
+        "official_name": "AlbertoPancorbo Solís",
+        "death_place": "Linares, Jaén,Spain† 69",
+        "death_date_raw": "1936.09.27",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64411",
+        "current_status": "Blessed",
+        "religious_order": "F.M.S.",
+        "official_name": "Alberto",
+        "death_place": "Montcada, Barcelona,Spain† 26",
+        "death_date_raw": "1936.10.08",
+        "short_bio": "Religious of Marist Brothers . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73107",
+        "current_status": "Saint",
+        "official_name": "Albinaof Caesarea",
+        "death_place": "Caesarea,Israel† 12",
+        "death_date_raw": "250",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65502",
+        "current_status": "Blessed",
+        "religious_order": "S.P. ad V.",
+        "official_name": "Albino",
+        "death_place": "Barcelona,Spain† 23",
+        "death_date_raw": "1937.02.15",
+        "short_bio": "Religious of Congregation of Saint Peter in Chains . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70615",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Aldegondede Maubeuge",
+        "death_place": "Maubeuge,France† 44",
+        "death_date_raw": "684.01.30",
+        "feast_date_raw": "01.30",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Maubeuge. Sister of Saint Waltrude de Mons .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "74124",
+        "current_status": "Saint",
+        "religious_order": "O.S.B. Clun.",
+        "official_name": "Aldegrin",
+        "death_place": "Baume,France",
+        "death_date_raw": "939",
+        "short_bio": "Monk of Benedictine Congregation of Cluny . Monk of Baume. Disciple of Saint Odon de Cluny .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "70616",
+        "current_status": "Saint",
+        "religious_order": "O.S.B.",
+        "official_name": "Aldetrudede Maubeuge",
+        "death_place": "Maubeuge,France",
+        "death_date_raw": "696",
+        "feast_date_raw": "02.25",
+        "short_bio": "Abbess and religious of Order of Saint Benedict (Benedictine Nuns) . Abbess of Maubeuge. Niece of Saint Aldegonde de Maubeuge . Sister of Saint Madelberte de Maubeuge .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66549",
+        "current_status": "Blessed",
+        "religious_order": "S.J.",
+        "official_name": "AleixoDelgado",
+        "death_place": "Tazacorte,Spain",
+        "death_date_raw": "1570.07.15",
+        "feast_date_raw": "07.15",
+        "short_bio": "Novice cleric of Society of Jesus (Jesuits) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64717",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Alejandro Antonio",
+        "death_place": "Tarragona,Spain† 28",
+        "death_date_raw": "1936.07.30",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "63704",
+        "current_status": "Blessed",
+        "religious_order": "O.H.",
+        "official_name": "Alejandro",
+        "death_place": "Boadillo del Monte, Madrid,Spain† 49",
+        "death_date_raw": "1936.09.01",
+        "feast_date_raw": "09.01",
+        "short_bio": "Religious of Order of the Hospitallers of Saint John of God . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64659",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Cap.",
+        "official_name": "Alejandro de Sobradillo",
+        "death_place": "Madrid,Spain† 34",
+        "death_date_raw": "1936.08.15",
+        "short_bio": "Priest of Order of Friars Minor Capuchin (Capuchin Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64753",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Alejandro Juan",
+        "death_place": "Vinaròs, Castellón,Spain† 46",
+        "death_date_raw": "1936.08.18",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64004",
+        "current_status": "Blessed",
+        "official_name": "AlejandroPlanas Saurí",
+        "death_place": "Garraf, Barcelona,Spain† 58",
+        "death_date_raw": "1936.11.19",
+        "feast_date_raw": "11.19",
+        "short_bio": "Layperson of Barcelona . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "80777",
+        "religious_order": "S.G.",
+        "official_name": "AlejandroValmala Urquiza",
+        "death_place": "Sant Adrià de Besòs, Barcelona,Spain† 23",
+        "death_date_raw": "1936.07.30",
+        "short_bio": "Religious of Brothers of Christian Instruction of Saint Gabriel (Gabrielite Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64981",
+        "current_status": "Blessed",
+        "religious_order": "F.S.C.",
+        "official_name": "Alejo Andrés",
+        "death_place": "Torrejon de Ardoz, Madrid,Spain† 47",
+        "death_date_raw": "1936.08.03",
+        "short_bio": "Religious of Brothers of the Christian Schools (Lasalians, De La Salle Brothers) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64657",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Cap.",
+        "official_name": "Alejo de Terradillos",
+        "death_place": "Jove, Asturias,Spain† 62",
+        "death_date_raw": "1936.08.14",
+        "short_bio": "Religious of Order of Friars Minor Capuchin (Capuchin Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "64706",
+        "current_status": "Blessed",
+        "official_name": "AlejoMiquel Rosell",
+        "death_place": "Tarragona,Spain† 53",
+        "death_date_raw": "1936.07.26",
+        "short_bio": "Priest of Tarragona . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67775",
+        "current_status": "Blessed",
+        "official_name": "AleksySobaszek",
+        "death_place": "KZ Dachau, Bayern,Germany† 47",
+        "death_date_raw": "1942.08.01",
+        "feast_date_raw": "08.01",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69539",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "II century?",
+        "feast_date_raw": "05.03",
+        "short_bio": "Layperson. Companion of Saint Evenzio and Saint Teodulo . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "71808",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "165?",
+        "feast_date_raw": "07.10",
+        "short_bio": "Layperson. One of seven sons of Saint Felicita di Roma . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73530",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Val di Non,Italy",
+        "death_date_raw": "397.05.29",
+        "feast_date_raw": "05.29",
+        "short_bio": "Layperson. Porter. Companion of Saint Sisinnio and Saint Martirio . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73799",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Sabina,Italy",
+        "death_date_raw": "III century?",
+        "short_bio": "Layperson. Companion of Saint Giacinto and Saint Tiburzio . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73830",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "IV century",
+        "feast_date_raw": "09.16",
+        "short_bio": "Layperson. Companion of Saint Vittore , Saint Felice and Saint Papia . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73843",
+        "current_status": "Saint",
+        "official_name": "Alessandro",
+        "death_place": "Baccanas,Italy",
+        "death_date_raw": "II century",
+        "feast_date_raw": "09.21",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "69789",
+        "current_status": "Saint",
+        "official_name": "Alessandrodi Bergamo",
+        "death_place": "Bergamo,Italy",
+        "death_date_raw": "303.08.26",
+        "feast_date_raw": "08.26",
+        "short_bio": "Layperson. Soldier. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "67974",
+        "current_status": "Blessed",
+        "official_name": "AlessandroDordi",
+        "death_place": "Riconada, Ancash,Peru† 60",
+        "death_date_raw": "1991.08.25",
+        "short_bio": "Priest. Member of Missionary Community of “Paradiso”. Fidei Donum missionary in Chimbote . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "41323",
+        "current_status": "Saint",
+        "religious_order": "B.",
+        "official_name": "AlessandroSauli",
+        "death_place": "Calozza,Italy† 58",
+        "death_date_raw": "1592.10.11",
+        "feast_date_raw": "10.11",
+        "short_bio": "Bishop and religious of Clerics Regular of Saint Paul (Barnabites) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72515",
+        "current_status": "Saint",
+        "official_name": "Alessiodi Roma",
+        "death_place": "Roma,Italy",
+        "death_date_raw": "412.07.17",
+        "feast_date_raw": "07.17",
+        "short_bio": "Layperson.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "25821",
+        "current_status": "Saint",
+        "religious_order": "O.S.M.",
+        "official_name": "AlessioFalconieri",
+        "death_place": "Monte Sennario,Italy† 109",
+        "death_date_raw": "1310.02.17",
+        "feast_date_raw": "02.17",
+        "short_bio": "Priest of Order of Friar Servants of Mary (Servites) .",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73378",
+        "current_status": "Saint",
+        "official_name": "Alexandar",
+        "death_place": "Carthage,Tunisia",
+        "death_date_raw": "250?",
+        "feast_date_raw": "04.10",
+        "short_bio": "Layperson. Companion of Saint Terence , Saint Africanus , Saint Maximus , Saint Pompeius and Saint Theodore . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72596",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Apamea,Turkiye",
+        "death_date_raw": "III century",
+        "feast_date_raw": "03.10",
+        "short_bio": "Layperson. Companion of Saint Caius . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73081",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Alexandria,Egypt",
+        "death_date_raw": "250",
+        "feast_date_raw": "12.12",
+        "short_bio": "Layperson. Companion of Saint Epimachus , Saint Ammonarion , Saint Mercuria and Saint Dionisia . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73293",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Caesarea in Palestina,Palestine",
+        "death_date_raw": "303",
+        "feast_date_raw": "03.24",
+        "short_bio": "Layperson. Companion of Saint Timolaus , Saint Denis , Saint Pausides , Saint Romulus , Saint Alexander , Saint Agapius and Saint Denis . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73295",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Caesarea in Palestina,Palestine",
+        "death_date_raw": "303",
+        "feast_date_raw": "03.24",
+        "short_bio": "Layperson. Companion of Saint Timolaus , Saint Denis , Saint Pausides , Saint Alexander , Saint Romulus , Saint Agapius and Saint Denis . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73653",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Philomelium,Turkiye",
+        "death_date_raw": "IV century",
+        "feast_date_raw": "07.13",
+        "short_bio": "Layperson. Soldier. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73862",
+        "current_status": "Saint",
+        "official_name": "Alexander",
+        "death_place": "Antioch,Turkiye",
+        "death_date_raw": "IV century",
+        "feast_date_raw": "09.28",
+        "short_bio": "Layperson. Blacksmith. Brother of Saint Alphius and Saint Zosimus . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66895",
+        "current_status": "Blessed",
+        "official_name": "AlexanderBlake",
+        "death_place": "Gray’s Inn Lane, London,England",
+        "death_date_raw": "1590.03.04",
+        "feast_date_raw": "03.04",
+        "short_bio": "Layperson of London . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66671",
+        "current_status": "Saint",
+        "religious_order": "S.J.",
+        "official_name": "AlexanderBriant",
+        "death_place": "Tyburn,England† 25",
+        "death_date_raw": "1581.12.01",
+        "feast_date_raw": "12.01",
+        "short_bio": "Priest of Society of Jesus (Jesuits) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66874",
+        "current_status": "Blessed",
+        "official_name": "AlexanderCrow",
+        "death_place": "York, North Yorkshire,England† 35",
+        "death_date_raw": "1586.11.30",
+        "feast_date_raw": "11.30",
+        "short_bio": "Priest of London . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73501",
+        "current_status": "Saint",
+        "official_name": "Alexanderof Ayaș",
+        "death_place": "Ayaș,Turkiye",
+        "death_date_raw": "III century",
+        "short_bio": "Layperson. Companion of Saint Thalalæus of Ayaș and Saint Asterius of Ayaș . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73307",
+        "current_status": "Saint",
+        "official_name": "Alexanderof Cæsarea",
+        "death_place": "Cæsarea in Palestine,Palestine",
+        "death_date_raw": "260",
+        "feast_date_raw": "03.28",
+        "short_bio": "Layperson. Companion of Saint Priscus of Cæsarea and Saint Malchus of Cæsarea . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "72439",
+        "current_status": "Saint",
+        "official_name": "Alexanderof Drizipara",
+        "death_place": "Drizipara,Turkiye",
+        "death_date_raw": "III century",
+        "short_bio": "Layperson. Roman soldier. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73275",
+        "current_status": "Saint",
+        "official_name": "Alexanderof Pydna",
+        "death_place": "North Macedonia",
+        "death_date_raw": "305?",
+        "feast_date_raw": "03.14",
+        "short_bio": "Priest. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66814",
+        "current_status": "Blessed",
+        "official_name": "AlexanderRawlins",
+        "death_place": "York, North Yorkshire,England",
+        "death_date_raw": "1595.04.07",
+        "feast_date_raw": "04.07",
+        "short_bio": "Priest of London . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73488",
+        "current_status": "Saint",
+        "official_name": "Alexandraof Ankara",
+        "death_place": "Ankara,Turkiye",
+        "death_date_raw": "303",
+        "feast_date_raw": "05.18",
+        "short_bio": "Layperson. Virgin. Companion of Saint Theodotus of Ankara , Saint Thecusa of Ankara , Saint Claudia of Ankara , Saint Faina of Ankara , Saint Euphrasia of Ankara , Saint Matrona of Ankara and Saint Julitta of Ankara . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65181",
+        "current_status": "Blessed",
+        "religious_order": "O.F.M. Cap.",
+        "official_name": "Alexandre de Barcelona",
+        "death_place": "Montcada, Barcelona,Spain† 26",
+        "death_date_raw": "1936.11.23",
+        "short_bio": "Priest of Order of Friars Minor Capuchin (Capuchin Franciscans) . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "73420",
+        "current_status": "Saint",
+        "official_name": "Alexandrede Lyon",
+        "death_place": "Lyon,France",
+        "death_date_raw": "178",
+        "feast_date_raw": "04.24",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "68557",
+        "current_status": "Blessed",
+        "official_name": "Alexandrina Mariada Costa",
+        "death_place": "Balazar,Portugal† 51",
+        "death_date_raw": "1955.10.13",
+        "feast_date_raw": "10.13",
+        "short_bio": "Layperson. Member of the Union of Salesian Cooperators. Mystic.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "3644",
+        "current_status": "Blessed",
+        "official_name": "AlexandruRusu",
+        "death_place": "Gherla,Romania† 78",
+        "death_date_raw": "1963.05.09",
+        "short_bio": "Bishop. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65989",
+        "current_status": "Blessed",
+        "official_name": "AlexisChoemon",
+        "death_place": "Hanazawa, Yonezawa, 山形県,Japan† 25",
+        "death_date_raw": "1629.01.12",
+        "short_bio": "Layperson of Niigata . Married. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66411",
+        "current_status": "Blessed",
+        "official_name": "AlexiusKim Si-u",
+        "death_place": "Daegu, Gyeongsang-do,South Korea† 32",
+        "death_date_raw": "1815.05?",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65636",
+        "current_status": "Blessed",
+        "official_name": "AlexiusNakamura",
+        "death_place": "Nagasaki, 長崎県,Japan† 57",
+        "death_date_raw": "1619.11.27",
+        "feast_date_raw": "11.27",
+        "short_bio": "Layperson of Nagasaki . Member of Confraternity of the Rosary. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65673",
+        "current_status": "Blessed",
+        "official_name": "AlexiusSanbashi Saburō",
+        "death_place": "Nishizaka, 長崎県,Japan† 20",
+        "death_date_raw": "1622.09.10",
+        "feast_date_raw": "09.10",
+        "short_bio": "Layperson of Nagasaki . Catechist. Member of Lay Dominicans. Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65974",
+        "current_status": "Blessed",
+        "official_name": "AlexiusSatō Seisuke",
+        "death_place": "Okusanbara, Yonezawa, 山形県,Japan",
+        "death_date_raw": "1629.01.12",
+        "short_bio": "Layperson of Niigata . Married. Husband of Blessed Lucia Satō . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "65926",
+        "current_status": "Blessed",
+        "official_name": "AlexiusSugi Shōhachi",
+        "death_place": "Unzen, 長崎県,Japan† 24",
+        "death_date_raw": "1627.02.28",
+        "short_bio": "Layperson of Nagasaki . Martyr.",
+        "is_doctor_of_church": false
+    },
+    {
+        "gcatholic_id": "66328",
+        "current_status": "Saint",
+        "official_name": "AlexiusU Se-yŏng",
+        "death_place": "Small West Gate, Seoul,South Korea† 20",
+        "death_date_raw": "1866.03.11",
+        "feast_date_raw": "03.11",
+        "short_bio": "Layperson. Martyr.",
+        "is_doctor_of_church": false
+    }
+]
