@@ -63,7 +63,7 @@
         "pontificate_start": "80 – 92",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Cletus",
         "profile_pontificate_start": "80",
         "profile_pontificate_end": "92",
         "birth_date": "25?",
@@ -4007,7 +4007,7 @@
         "pontificate_start": "999.04 – 1003.05",
         "pontificate_end": "France",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Gerberto d’Aurillac",
         "profile_pontificate_start": "999.04.02",
         "profile_pontificate_end": "1003.05.12",
         "birth_date": "945",
@@ -4182,8 +4182,8 @@
         "pontificate_end": "Italy",
         "notes": "",
         "baptism_name": "Teofilatto dei conti di Tuscolo",
-        "profile_pontificate_start": "1032.08",
-        "profile_pontificate_end": "1044.09, 1045.03.10",
+        "profile_pontificate_start": "1047.10",
+        "profile_pontificate_end": "1048.07.17",
         "birth_date": "1012?",
         "birth_place": "Roma, Italy",
         "episcopal_motto": null,
@@ -4210,7 +4210,7 @@
         "pontificate_start": "1045.01 – 1045.03",
         "pontificate_end": "Italy",
         "notes": "Sylvester III was an antipope if the forcible removal of Benedict IX in 1044 was illegitimate.",
-        "baptism_name": null,
+        "baptism_name": "Giovanni de’ Crescenzi Ottaviani",
         "profile_pontificate_start": "1045.01.13",
         "profile_pontificate_end": "1045.03.09",
         "birth_date": "1000?",
@@ -4240,8 +4240,8 @@
         "pontificate_end": "Italy",
         "notes": "(again)",
         "baptism_name": "Teofilatto dei conti di Tuscolo",
-        "profile_pontificate_start": "1032.08",
-        "profile_pontificate_end": "1044.09, 1045.03.10",
+        "profile_pontificate_start": "1047.10",
+        "profile_pontificate_end": "1048.07.17",
         "birth_date": "1012?",
         "birth_place": "Roma, Italy",
         "episcopal_motto": null,
@@ -4327,8 +4327,8 @@
         "pontificate_end": "Italy",
         "notes": "(again)",
         "baptism_name": "Teofilatto dei conti di Tuscolo",
-        "profile_pontificate_start": "1032.08",
-        "profile_pontificate_end": "1044.09, 1045.03.10",
+        "profile_pontificate_start": "1047.10",
+        "profile_pontificate_end": "1048.07.17",
         "birth_date": "1012?",
         "birth_place": "Roma, Italy",
         "episcopal_motto": null,
@@ -4355,7 +4355,7 @@
         "pontificate_start": "1047.12 – 1048.08",
         "pontificate_end": "Germany",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Poppone de’ Curagnoni",
         "profile_pontificate_start": "1047.12.17",
         "profile_pontificate_end": "1048.08.09",
         "birth_date": "1000?",
@@ -4442,7 +4442,7 @@
         "pontificate_start": "1057.08 – 1058.03",
         "pontificate_end": "France",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Frédéric de Lorraine",
         "profile_pontificate_start": "1057.08.02",
         "profile_pontificate_end": "1058.03.29",
         "birth_date": "1020",
@@ -4463,7 +4463,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O.S.B. Cas."
     },
     {
         "succession_number": "155",
@@ -4471,7 +4471,7 @@
         "pontificate_start": "1058.12 – 1061.07",
         "pontificate_end": "France",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Gérard de Bourgogne",
         "profile_pontificate_start": "1058.12",
         "profile_pontificate_end": "1061.07.27",
         "birth_date": "980",
@@ -4529,7 +4529,7 @@
         "pontificate_start": "1073.04 – 1085.05",
         "pontificate_end": "Italy",
         "notes": "Beatified by Gregory XIII (1584) Canonised by Paul V (1606)",
-        "baptism_name": null,
+        "baptism_name": "Ildebrando Aldobrandeschi di Soana",
         "profile_pontificate_start": "1073.04.22",
         "profile_pontificate_end": "1085.05.25",
         "birth_date": "1020",
@@ -4550,7 +4550,7 @@
         "canonised_date": "1606",
         "feast_day": "05-25",
         "buried_at": "Basilica Cattedrale Primaziale di Santa Maria degli Angeli, San Matteo e San Gregorio VII , Salerno, Italy (Body and tomb) Antipope Honorius II",
-        "religious_order": null
+        "religious_order": "O.S.B. Clun."
     },
     {
         "succession_number": "158",
@@ -4558,7 +4558,7 @@
         "pontificate_start": "1086.05 – 1087.09",
         "pontificate_end": "Italy",
         "notes": "Cult recognized around 1100",
-        "baptism_name": null,
+        "baptism_name": "Dauferio di Benevento",
         "profile_pontificate_start": "1086.05.24",
         "profile_pontificate_end": "1087.09.16",
         "birth_date": "1027",
@@ -4579,7 +4579,7 @@
         "canonised_date": null,
         "feast_day": "09-16",
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O.S.B. Cas."
     },
     {
         "succession_number": "159",
@@ -4587,7 +4587,7 @@
         "pontificate_start": "1088.03 – 1099.07",
         "pontificate_end": "France",
         "notes": "Cult recognized by Leo XIII (1881.07.14)",
-        "baptism_name": null,
+        "baptism_name": "Ottoni di Lagery di Châtillon-sur-Marne",
         "profile_pontificate_start": "1088.03.12",
         "profile_pontificate_end": "1099.07.29",
         "birth_date": "1042",
@@ -4608,7 +4608,7 @@
         "canonised_date": null,
         "feast_day": "07-29",
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O.S.B. Clun."
     },
     {
         "succession_number": "160",
@@ -4616,7 +4616,7 @@
         "pontificate_start": "1099.08 – 1118.01",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Ranierio di Bleda",
         "profile_pontificate_start": "1099.08.13",
         "profile_pontificate_end": "1118.01.21",
         "birth_date": "1050?",
@@ -4637,7 +4637,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O. Cist."
     },
     {
         "succession_number": "161",
@@ -4645,7 +4645,7 @@
         "pontificate_start": "1118.01 – 1119.01",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Giovanni Caetani",
         "profile_pontificate_start": "1118.01.24",
         "profile_pontificate_end": "1119.01.28",
         "birth_date": "1060?",
@@ -4666,7 +4666,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Abbaye bénédictine de Saint-Pierre et Saint-Paul , Cluny, France (Fragments) Antipope Sylvester IV",
-        "religious_order": null
+        "religious_order": "O.S.B. Cas."
     },
     {
         "succession_number": "162",
@@ -4703,7 +4703,7 @@
         "pontificate_start": "1124.12 – 1130.02",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Lamberto Scannabecchi",
         "profile_pontificate_start": "1124.12.15",
         "profile_pontificate_end": "1130.02.13",
         "birth_date": "1060-02-09",
@@ -4724,7 +4724,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "C.R.S.A."
     },
     {
         "succession_number": "164",
@@ -4732,7 +4732,7 @@
         "pontificate_start": "1130.02 – 1143.09",
         "pontificate_end": "Italy",
         "notes": "10th Ecumenical Council (1139): Lateran II (Arnold of Brescia, etc.)",
-        "baptism_name": null,
+        "baptism_name": "Gregorio Papareschi",
         "profile_pontificate_start": "1130.02.14",
         "profile_pontificate_end": "1143.09.24",
         "birth_date": "1082?",
@@ -4753,7 +4753,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica di Santa Maria in Trastevere , Roma, Italy (Sarcophagus) Antipope Anacletus II",
-        "religious_order": null
+        "religious_order": "C.R.L."
     },
     {
         "succession_number": "165",
@@ -4790,7 +4790,7 @@
         "pontificate_start": "1144.03 – 1145.02",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Gerardo Caccianemici dall’Orso",
         "profile_pontificate_start": "1144.03.09",
         "profile_pontificate_end": "1145.02.15",
         "birth_date": "1095?",
@@ -4811,7 +4811,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "C.R.S.M.R."
     },
     {
         "succession_number": "167",
@@ -4819,7 +4819,7 @@
         "pontificate_start": "1145.02 – 1153.07",
         "pontificate_end": "Italy",
         "notes": "Cult recognized by Pius IX (1872.10.03)",
-        "baptism_name": null,
+        "baptism_name": "Bernardo Paganelli",
         "profile_pontificate_start": "1145.02.15",
         "profile_pontificate_end": "1153.07.08",
         "birth_date": "1080?",
@@ -4840,7 +4840,7 @@
         "canonised_date": null,
         "feast_day": "07-08",
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O. Cist."
     },
     {
         "succession_number": "168",
@@ -4848,7 +4848,7 @@
         "pontificate_start": "1153.07 – 1154.12",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Corrado della Suburra",
         "profile_pontificate_start": "1153.07.09",
         "profile_pontificate_end": "1154.12.03",
         "birth_date": "1073?",
@@ -4869,7 +4869,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Vatican Museum, Vatican City State",
-        "religious_order": null
+        "religious_order": "C.R.L."
     },
     {
         "succession_number": "169",
@@ -4877,7 +4877,7 @@
         "pontificate_start": "1154.12 – 1159.09",
         "pontificate_end": "England",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Nicholas Breakspear",
         "profile_pontificate_start": "1154.12.04",
         "profile_pontificate_end": "1159.09.01",
         "birth_date": "1100?",
@@ -4898,7 +4898,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Crypt of Basilica Papale di San Pietro in Vaticano , Vatican City State (Inscription, Sarcophagus)",
-        "religious_order": null
+        "religious_order": "C.R.S.A."
     },
     {
         "succession_number": "170",
@@ -4906,7 +4906,7 @@
         "pontificate_start": "1159.09 – 1181.08",
         "pontificate_end": "Italy",
         "notes": "11th Ecumenical Council (1179): Lateran III (Papal Elections, etc.)",
-        "baptism_name": null,
+        "baptism_name": "Rolando Bandinelli",
         "profile_pontificate_start": "1159.09.07",
         "profile_pontificate_end": "1181.08.30",
         "birth_date": "1100?",
@@ -4927,7 +4927,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Arcibasilica Papale di Santissimo Salvatore e Santi Giovanni Battista ed Evangelista al Laterano , Roma, Italy (Cenotaph) Antipope Victor IV",
-        "religious_order": null
+        "religious_order": "C.R.L."
     },
     {
         "succession_number": "171",
@@ -4935,7 +4935,7 @@
         "pontificate_start": "1181.09 – 1185.11",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Ubaldo Allucingoli",
         "profile_pontificate_start": "1181.09.01",
         "profile_pontificate_end": "1185.11.25",
         "birth_date": "1097",
@@ -4956,7 +4956,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Cattedrale di Santa Maria Assunta , Verona, Italy (Wall cenotaph) Antipope Innocent III",
-        "religious_order": null
+        "religious_order": "O. Cist."
     },
     {
         "succession_number": "172",
@@ -5254,7 +5254,7 @@
         "pontificate_start": "1261.08 – 1264.10",
         "pontificate_end": "France",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Jacques Pantaléon",
         "profile_pontificate_start": "1261.08.29",
         "profile_pontificate_end": "1264.10.02",
         "birth_date": "1195",
@@ -5312,7 +5312,7 @@
         "pontificate_start": "1271.09 – 1276.01",
         "pontificate_end": "Italy",
         "notes": "14th Ecumenical Council (1274): Lyons II (Reunion, etc.) Cult recognized by Clement XI (1713.09.12)",
-        "baptism_name": null,
+        "baptism_name": "Tebaldo Visconti",
         "profile_pontificate_start": "1271.09.01",
         "profile_pontificate_end": "1276.01.10",
         "birth_date": "1210",
@@ -5333,7 +5333,7 @@
         "canonised_date": null,
         "feast_day": "01-10",
         "buried_at": "Cattedrale di Santi Donato e Pietro , Arezzo, Italy (Body and sarcophagus)",
-        "religious_order": null
+        "religious_order": "O. Cist."
     },
     {
         "succession_number": "185",
@@ -5341,7 +5341,7 @@
         "pontificate_start": "1276.01 – 1276.06",
         "pontificate_end": "France",
         "notes": "Cult recognized by Leo XIII (1898.03.14)",
-        "baptism_name": null,
+        "baptism_name": "Pierre de Tarentaise",
         "profile_pontificate_start": "1276.01.21",
         "profile_pontificate_end": "1276.06.22",
         "birth_date": "1225",
@@ -5362,7 +5362,7 @@
         "canonised_date": null,
         "feast_day": "06-22",
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O.P."
     },
     {
         "succession_number": "186",
@@ -5399,7 +5399,7 @@
         "pontificate_start": "1276.09 – 1277.05",
         "pontificate_end": "Portugal",
         "notes": "Elimination was made of the name of John XX in an effort to rectify the numerical designation of popes named John. The error dates back to the time of John XV.",
-        "baptism_name": null,
+        "baptism_name": "João Pedro Julião",
         "profile_pontificate_start": "1276.09.16",
         "profile_pontificate_end": "1277.05.20",
         "birth_date": "1215?",
@@ -5515,7 +5515,7 @@
         "pontificate_start": "1288.02 – 1292.04",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Girolamo Masci",
         "profile_pontificate_start": "1288.02.15",
         "profile_pontificate_end": "1292.04.04",
         "birth_date": "1227-09-30",
@@ -5536,7 +5536,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di Santa Maria Maggiore , Roma, Italy (Tomb monument)",
-        "religious_order": null
+        "religious_order": "O.F.M."
     },
     {
         "succession_number": "192",
@@ -5544,7 +5544,7 @@
         "pontificate_start": "1294.07 – 1294.12",
         "pontificate_end": "Italy",
         "notes": "Canonised by Clement V (1313.05.05)",
-        "baptism_name": null,
+        "baptism_name": "Pietro del Morrone",
         "profile_pontificate_start": "1294.07.05",
         "profile_pontificate_end": "1294.12.13",
         "birth_date": "1215",
@@ -5565,7 +5565,7 @@
         "canonised_date": "1313.05.05",
         "feast_day": "05-19",
         "buried_at": "Basilica di Santa Maria di Collemaggio , L’Aquila, Italy (Body and tomb monument)",
-        "religious_order": null
+        "religious_order": "O.S.B. Cel."
     },
     {
         "succession_number": "193",
@@ -5602,7 +5602,7 @@
         "pontificate_start": "1303.10 – 1304.07",
         "pontificate_end": "Italy",
         "notes": "Beatified by Clement XII (1736.04.24)",
-        "baptism_name": null,
+        "baptism_name": "Niccolò di Boccasini",
         "profile_pontificate_start": "1303.10.22",
         "profile_pontificate_end": "1304.07.07",
         "birth_date": "1240",
@@ -5623,7 +5623,7 @@
         "canonised_date": null,
         "feast_day": "07-07",
         "buried_at": "Basilica di San Domenico , Perugia, Italy (Wall tomb and ossurary)",
-        "religious_order": null
+        "religious_order": "O.P."
     },
     {
         "succession_number": "195",
@@ -5660,7 +5660,7 @@
         "pontificate_start": "1316.08 – 1334.12",
         "pontificate_end": "France",
         "notes": "From 1309-77 Avignon was the residence of a series of French popes during a period of power struggles between the rulers of France, Bavaria and England and the Church. Despite positive achievements it was the prologue to the Western Schism which began in 1378. Urban V's cult recognized by Pius IX (1870.03.10)",
-        "baptism_name": null,
+        "baptism_name": "Jacques Duèze",
         "profile_pontificate_start": "1316.08.07",
         "profile_pontificate_end": "1334.12.04",
         "birth_date": "1249",
@@ -5689,7 +5689,7 @@
         "pontificate_start": "1334.12 – 1342.04",
         "pontificate_end": "France",
         "notes": null,
-        "baptism_name": null,
+        "baptism_name": "Jacques Fournier",
         "profile_pontificate_start": "1334.12.20",
         "profile_pontificate_end": "1342.04.25",
         "birth_date": "1285",
@@ -5710,7 +5710,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Musées Calvet, Avignon, France Antipope Nicholas V",
-        "religious_order": null
+        "religious_order": "O. Cist."
     },
     {
         "succession_number": "198",
@@ -5718,7 +5718,7 @@
         "pontificate_start": "1342.05 – 1352.12",
         "pontificate_end": "France",
         "notes": null,
-        "baptism_name": null,
+        "baptism_name": "Pierre Roger de Beaufort-Turenne",
         "profile_pontificate_start": "1342.05.07",
         "profile_pontificate_end": "1352.12.06",
         "birth_date": "1291",
@@ -5739,7 +5739,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Abbaye de la Chaise-Dieu, Avignon, France",
-        "religious_order": null
+        "religious_order": "O.S.B. Clun."
     },
     {
         "succession_number": "199",
@@ -5747,7 +5747,7 @@
         "pontificate_start": "1352.12 – 1362.09",
         "pontificate_end": "France",
         "notes": null,
-        "baptism_name": null,
+        "baptism_name": "Étienne Aubert",
         "profile_pontificate_start": "1352.12.18",
         "profile_pontificate_end": "1362.09.12",
         "birth_date": "1282",
@@ -5776,7 +5776,7 @@
         "pontificate_start": "1362.09 – 1370.12",
         "pontificate_end": "France",
         "notes": null,
-        "baptism_name": null,
+        "baptism_name": "Guillaume de Grimoald",
         "profile_pontificate_start": "1362.09.28",
         "profile_pontificate_end": "1370.12.19",
         "birth_date": "1310",
@@ -5797,7 +5797,7 @@
         "canonised_date": null,
         "feast_day": "12-19",
         "buried_at": "Basilique Saint-Victor , Marseille, France (Cenotaph)",
-        "religious_order": null
+        "religious_order": "O.S.B. Cas."
     },
     {
         "succession_number": "201",
@@ -5979,7 +5979,7 @@
         "pontificate_start": "1431.03 – 1447.02",
         "pontificate_end": "Italy",
         "notes": "17th Ecumenical Council (1431-35): Basle-Florence (Reform and Union with the Greeks)",
-        "baptism_name": null,
+        "baptism_name": "Gabriele Condulmer",
         "profile_pontificate_start": "1431.03.03",
         "profile_pontificate_end": "1447.02.23",
         "birth_date": "1388",
@@ -6000,7 +6000,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Chiesa di San Salvatore in Lauro , Roma, Italy (Wall tomb)",
-        "religious_order": null
+        "religious_order": "C.R.S.A."
     },
     {
         "succession_number": "208",
@@ -6124,7 +6124,7 @@
         "pontificate_start": "1471.08 – 1484.08",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Francesco della Rovere",
         "profile_pontificate_start": "1471.08.09",
         "profile_pontificate_end": "1484.08.12",
         "birth_date": "1414-07-21",
@@ -6145,7 +6145,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di San Pietro in Vaticano , Vatican City State (Floor marker, Floor cenotaph in St. Peter's Treasury)",
-        "religious_order": null
+        "religious_order": "O.F.M."
     },
     {
         "succession_number": "213",
@@ -6153,7 +6153,7 @@
         "pontificate_start": "1484.08 – 1492.07",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Giovanni Battista Cibò",
         "profile_pontificate_start": "1484.08.29",
         "profile_pontificate_end": "1492.07.25",
         "birth_date": "1432",
@@ -6240,7 +6240,7 @@
         "pontificate_start": "1503.11 – 1513.02",
         "pontificate_end": "Italy",
         "notes": "18th Ecumenical Council (1512-17): Lateran V (Reform)",
-        "baptism_name": null,
+        "baptism_name": "Giuliano della Rovere",
         "profile_pontificate_start": "1503.11.01",
         "profile_pontificate_end": "1513.02.21",
         "birth_date": "1453-12-05",
@@ -6261,7 +6261,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di San Pietro in Vaticano , Vatican City State (Floor marker) Basilica di San Pietro in Vincoli al Colle Oppio , Roma, Italy (Cenotaph)",
-        "religious_order": null
+        "religious_order": "O.F.M."
     },
     {
         "succession_number": "217",
@@ -6269,7 +6269,7 @@
         "pontificate_start": "1513.03 – 1521.12",
         "pontificate_end": "Italy",
         "notes": null,
-        "baptism_name": null,
+        "baptism_name": "Giovanni de’ Medici",
         "profile_pontificate_start": "1513.03.09",
         "profile_pontificate_end": "1521.12.01",
         "birth_date": "1475-12-11",
@@ -6327,7 +6327,7 @@
         "pontificate_start": "1523.11 – 1534.09",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Giulio de’ Medici",
         "profile_pontificate_start": "1523.11.19",
         "profile_pontificate_end": "1534.09.25",
         "birth_date": "1478-05-26",
@@ -6501,7 +6501,7 @@
         "pontificate_start": "1566.01 – 1572.05",
         "pontificate_end": "Italy",
         "notes": "Canonised by Clement XI (1712.05.22)",
-        "baptism_name": null,
+        "baptism_name": "Antonio-Michele Ghislieri",
         "profile_pontificate_start": "1566.01.07",
         "profile_pontificate_end": "1572.05.01",
         "birth_date": "1504-01-17",
@@ -6522,7 +6522,7 @@
         "canonised_date": "1712.05.22",
         "feast_day": "04-30",
         "buried_at": "Basilica Papale di Santa Maria Maggiore , Roma, Italy (Body and tomb monument)",
-        "religious_order": null
+        "religious_order": "O.P."
     },
     {
         "succession_number": "226",
@@ -6559,7 +6559,7 @@
         "pontificate_start": "1585.04 – 1590.08",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Felice Peretti",
         "profile_pontificate_start": "1585.04.24",
         "profile_pontificate_end": "1590.08.27",
         "birth_date": "1521-12-13",
@@ -6580,7 +6580,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di Santa Maria Maggiore , Roma, Italy (Tomb monument)",
-        "religious_order": null
+        "religious_order": "O.F.M. Conv."
     },
     {
         "succession_number": "228",
@@ -6617,7 +6617,7 @@
         "pontificate_start": "1590.12 – 1591.10",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Niccolò Sfondrati",
         "profile_pontificate_start": "1590.12.05",
         "profile_pontificate_end": "1591.10.16",
         "birth_date": "1535-02-11",
@@ -6704,7 +6704,7 @@
         "pontificate_start": "1605.04 – 1605.04",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Alessandro de’ Medici",
         "profile_pontificate_start": "1605.04.01",
         "profile_pontificate_end": "1605.04.27",
         "birth_date": "1535-06-02",
@@ -7081,7 +7081,7 @@
         "pontificate_start": "1724.05 – 1730.02",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Vincenzo Maria Orsini de Gravina",
         "profile_pontificate_start": "1724.05.29",
         "profile_pontificate_end": "1730.02.21",
         "birth_date": "1649-02-02",
@@ -7102,7 +7102,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica di Santa Maria sopra Minerva , Roma, Italy (Tomb monument)",
-        "religious_order": null
+        "religious_order": "O.P."
     },
     {
         "succession_number": "246",
@@ -7197,7 +7197,7 @@
         "pontificate_start": "1769.05 – 1774.09",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Giovanni Vincenzo Antonio Ganganelli",
         "profile_pontificate_start": "1769.05.19",
         "profile_pontificate_end": "1774.09.22",
         "birth_date": "1705-10-30",
@@ -7218,7 +7218,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di San Pietro in Vaticano , Vatican City State (Tomb monument)",
-        "religious_order": null
+        "religious_order": "O.F.M. Conv."
     },
     {
         "succession_number": "250",
@@ -7255,7 +7255,7 @@
         "pontificate_start": "1800.03 – 1823.08",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Barnaba Chiaramonti",
         "profile_pontificate_start": "1800.03.14",
         "profile_pontificate_end": "1823.08.20",
         "birth_date": "1742-08-14",
@@ -7276,7 +7276,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di San Pietro in Vaticano , Vatican City State (Tomb monument)",
-        "religious_order": null
+        "religious_order": "O.S.B. Cas."
     },
     {
         "succession_number": "252",
@@ -7342,7 +7342,7 @@
         "pontificate_start": "1831.02 – 1846.06",
         "pontificate_end": "Italy",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Bartolomeo Alberto Cappellari",
         "profile_pontificate_start": "1831.02.02",
         "profile_pontificate_end": "1846.06.01",
         "birth_date": "1765-09-18",
@@ -7363,7 +7363,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": "Basilica Papale di San Pietro in Vaticano , Vatican City State (Tomb monument)",
-        "religious_order": null
+        "religious_order": "Camaldolese Congregation of the Order of Saint Benedict"
     },
     {
         "succession_number": "255",
@@ -7380,7 +7380,7 @@
         "cardinals_created": 123,
         "documents_issued": 85,
         "saints_proclaimed": 63,
-        "blesseds_proclaimed": 331,
+        "blesseds_proclaimed": 332,
         "ordained_priest_date": "1819.04.10",
         "consecrated_bishop_date": "1827.06.03",
         "created_cardinal_date": null,
@@ -7436,7 +7436,7 @@
         "birth_place": "Riese Pio X, Italy",
         "episcopal_motto": "Instaurare omnia in Christo",
         "cardinals_created": 50,
-        "documents_issued": 28,
+        "documents_issued": 29,
         "saints_proclaimed": 32,
         "blesseds_proclaimed": 92,
         "ordained_priest_date": "1858.09.18",
@@ -7632,7 +7632,7 @@
         "pontificate_start": "1978.10 – 2005.04",
         "pontificate_end": "Poland",
         "notes": "Beatified by Benedict XVI (2011.05.01) Canonised by Francis (2014.04.27)",
-        "baptism_name": null,
+        "baptism_name": "Karol Józef Wojtyła",
         "profile_pontificate_start": "1978.10.16",
         "profile_pontificate_end": "2005.04.02",
         "birth_date": "1920-05-18",
@@ -7690,7 +7690,7 @@
         "pontificate_start": "2013.03 – 2025.04",
         "pontificate_end": "Argentina",
         "notes": "",
-        "baptism_name": null,
+        "baptism_name": "Jorge Mario Bergoglio",
         "profile_pontificate_start": "2013.03.13",
         "profile_pontificate_end": "2025.04.21",
         "birth_date": "1936-12-17",
@@ -7711,7 +7711,7 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "Society of Jesus"
     },
     {
         "succession_number": "267",
@@ -7719,16 +7719,16 @@
         "pontificate_start": "2025.05 – ...",
         "pontificate_end": "USA",
         "notes": "",
-        "baptism_name": null,
-        "profile_pontificate_start": null,
+        "baptism_name": "Robert Francis Prevost",
+        "profile_pontificate_start": "2025.05.08",
         "profile_pontificate_end": null,
         "birth_date": "1955-09-14",
         "birth_place": "Chicago, IL, USA",
         "episcopal_motto": "In illo uno unum",
         "cardinals_created": 0,
-        "documents_issued": 401,
+        "documents_issued": 530,
         "saints_proclaimed": 9,
-        "blesseds_proclaimed": 200,
+        "blesseds_proclaimed": 212,
         "ordained_priest_date": "1982.06.19",
         "consecrated_bishop_date": "2014.12.12",
         "created_cardinal_date": "2023.09.30",
@@ -7740,6 +7740,6 @@
         "canonised_date": null,
         "feast_day": null,
         "buried_at": null,
-        "religious_order": null
+        "religious_order": "O.S.A."
     }
 ]
