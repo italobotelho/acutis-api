@@ -7,7 +7,14 @@ env/
 .env
 
 .vscode/
+
+# SQLite databases
 *.db
 *.sqlite
 *.sqlite3
+
+# Data extraction dumps
+*dump.html
+
+# Mac DS
 .DS_Store
